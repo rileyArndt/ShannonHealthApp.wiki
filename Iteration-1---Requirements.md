@@ -1,6 +1,6 @@
 0: Project/Product Title
 
-1: Team Info: Include the team's name, and team members' names.
+1: Team Info: 5-Bit Coders, Mitchell Martin, Riley Arndt, Cody Digby, Clay Chasteen, Nick Diaz De Lope Diaz
 
 2: Vision Statement: Summarize your project in a few sentences.
 
