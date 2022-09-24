@@ -6,7 +6,7 @@
 without having to use the website. We want to provide the necessary features as well as adding supplementary features for 
 users to keep track of their progress.
 
-3: Feature List: 
+## 3: Feature List: 
 Diaz:
 Login Page, Links To My Chart, Credit Card Hand, Security Compliance
 Riley:
