@@ -8,8 +8,6 @@ users to keep track of their progress.
 
 3: Feature List: 
 Diaz:
-
-***
 Login Page
 Links To My Chart, Credit Card Hand, Security Compliance
 Riley:
