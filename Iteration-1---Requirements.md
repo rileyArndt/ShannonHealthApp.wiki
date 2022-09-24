@@ -7,16 +7,16 @@ without having to use the website. We want to provide the necessary features as 
 users to keep track of their progress.
 
 3: Feature List: 
-* Diaz:
-> Login Page, Links To My Chart, Credit Card Hand, Security Compliance
-* Riley:
-> Widgets(Dashboard, Glance at Data), Telephone Conference, My Chart Links
-* Clay:
-> Dietary Tracker(Call To Schedule), Health Progress, Immediate Health History, Physical Therapy Guide
-* Cody:
-> Map, Urgent Health Care Wait Times, COVID-Updates, Find My Doctor, Pharmacy Finder
-* Mitchell:
-> User-Interface, Help, Prescription Details(e.g. Prescription Cost, Notifications when a prescription Ready) 
+> * Diaz:
+> > Login Page, Links To My Chart, Credit Card Hand, Security Compliance
+> * Riley:
+> > Widgets(Dashboard, Glance at Data), Telephone Conference, My Chart Links
+> * Clay:
+> > Dietary Tracker(Call To Schedule), Health Progress, Immediate Health History, Physical Therapy Guide
+> * Cody:
+> > Map, Urgent Health Care Wait Times, COVID-Updates, Find My Doctor, Pharmacy Finder
+> * Mitchell:
+> > User-Interface, Help, Prescription Details(e.g. Prescription Cost, Notifications when a prescription Ready) 
 
 4: UML Use Case Diagram:
 https://docs.google.com/presentation/d/1ktcU9KMBRZvZo6-2oL7t__OhYQ65Kwoe6y_XL2YfZ5w/edit?usp=sharing
