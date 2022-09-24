@@ -25,14 +25,14 @@ https://docs.google.com/presentation/d/1ktcU9KMBRZvZo6-2oL7t__OhYQ65Kwoe6y_XL2Yf
 https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOypwgI/edit?usp=sharing
 
 6: Key use-cases:
-The user logs into his account.
-The user forgets his password. He selects the "Forgot Password" Button.
-The user creates an account.
-The user presses the "Help" icon to understand the website. (Chatbot)
-The user presses the "Profile" icon to update their contact information.
-The user clicks the "Pay Bill" icon to pay their bill on Shannon's Website.
-The user clicks the "Links to MyChart" icon to check their MyChart on Shannon's Website
-The user clicks the "Home" icon to return back to the home page.
+> * The user logs into his account.
+> * The user forgets his password. He selects the "Forgot Password" Button.
+> * The user creates an account.
+> * The user presses the "Help" icon to understand the website. (Chatbot)
+> * The user presses the "Profile" icon to update their contact information.
+> * The user clicks the "Pay Bill" icon to pay their bill on Shannon's Website.
+> * The user clicks the "Links to MyChart" icon to check their MyChart on Shannon's Website
+> * The user clicks the "Home" icon to return back to the home page.
 
 7: Architecture:
 Packages:
