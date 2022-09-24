@@ -19,9 +19,10 @@ Mitchell:
 User-Interface, Help, Prescription Details(e.g. Prescription Cost, Notifications when a prescription Ready) 
 
 4: UML Use Case Diagram:
-![](file:///C:/Users/agini/Downloads/ShannonCaseDiagram.drawio.pdf)
+https://docs.google.com/presentation/d/1ktcU9KMBRZvZo6-2oL7t__OhYQ65Kwoe6y_XL2YfZ5w/edit?usp=sharing
 
-5: UI Sketches: (aka storyboards/mocks) Key UI elements to help express your vision. If it is a phone app you are encouraged to use one of the many nice storyboarding tools for this. Focus on the non-trivial aspects of the app, not the obvious features such as login or change password.
+5: UI Sketches: (aka storyboards/mocks) 
+https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOypwgI/edit?usp=sharing
 
 6: Key use-cases:
 The user logs into his account.
@@ -33,7 +34,7 @@ The user clicks the "Pay Bill" icon to pay their bill on Shannon's Website.
 The user clicks the "Links to MyChart" icon to check their MyChart on Shannon's Website
 The user clicks the "Home" icon to return back to the home page.
 
-7: Architecture: Describe the major packages, components, and your proposed deployment methodology. Include a listing of Frameworks, libraries, tools, etc. you plan to use.   
+7: Architecture:
 Packages:
 Python, SQL
 Frameworks:
