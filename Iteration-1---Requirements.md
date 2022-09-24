@@ -35,9 +35,9 @@ https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOyp
 > * The user clicks the "Home" icon to return back to the home page.
 
 7: Architecture:
-Packages:
-Python, SQL
-Frameworks:
-Kivy, Google Collaborate, Shannon Website, Kivy Garden(OpenStreetMap),
-Components:
-Raspberry Pi
+> * Packages:
+> > Python, SQL
+> * Frameworks:
+> > Kivy, Google Collaborate, Shannon Website, Kivy Garden(OpenStreetMap),
+> * Components:
+> > Raspberry Pi
