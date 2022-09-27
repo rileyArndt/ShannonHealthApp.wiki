@@ -19,7 +19,7 @@ users to keep track of their progress.
 > > User-Interface, Help, Prescription Details(e.g. Prescription Cost, Notifications when a prescription Ready) 
 
 4: UML Use Case Diagram:
-https://docs.google.com/presentation/d/1ktcU9KMBRZvZo6-2oL7t__OhYQ65Kwoe6y_XL2YfZ5w/edit?usp=sharing
+https://drive.google.com/file/d/1Q6U67ntSaC78TQd6301X9zXrgjy49k7t/view?usp=sharing
 
 5: UI Sketches: (aka storyboards/mocks) 
 https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOypwgI/edit?usp=sharing
