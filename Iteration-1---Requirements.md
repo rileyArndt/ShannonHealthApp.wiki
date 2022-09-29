@@ -1,4 +1,4 @@
-0: Project/Product Title
+0: Shannon Health App
 
 1: Team Info: 5-Bit Coders, Mitchell Martin, Riley Arndt, Cody Digby, Clay Chasteen, Nick Diaz De Lope Diaz
 
