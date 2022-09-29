@@ -22,8 +22,6 @@ users to keep track of their progress.
 
 ## 4: UML Use Case Diagram:
 https://drive.google.com/file/d/1Q6U67ntSaC78TQd6301X9zXrgjy49k7t/view?usp=sharing
-[ShannonCaseDiagram.drawio.pdf](https://github.com/rileyArndt/ShannonHealthApp/files/9675859/ShannonCaseDiagram.drawio.pdf)
-
 
 ## 5: UI Sketches:
 (aka storyboards/mocks) 
