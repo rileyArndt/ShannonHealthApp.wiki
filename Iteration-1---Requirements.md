@@ -6,7 +6,7 @@
 without having to use the website. We want to provide the necessary features as well as add supplementary features for 
 users to keep track of their progress.
 
-3: Feature List: 
+## 3: Feature List: 
 > * Diaz:
 > > Login Page, Links To My Chart, Credit Card Hand, Security Compliance
 > * Riley:
@@ -18,13 +18,13 @@ users to keep track of their progress.
 > * Mitchell:
 > > User-Interface, Help, Prescription Details(e.g. Prescription Cost, Notifications when a prescription Ready) 
 
-4: UML Use Case Diagram:
+## 4: UML Use Case Diagram:
 https://drive.google.com/file/d/1Q6U67ntSaC78TQd6301X9zXrgjy49k7t/view?usp=sharing
 
-5: UI Sketches: (aka storyboards/mocks) 
+## 5: UI Sketches: (aka storyboards/mocks) 
 https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOypwgI/edit?usp=sharing
 
-6: Key use-cases:
+## 6: Key use-cases:
 > * The user logs into his account.
 > * The user forgets his password. He selects the "Forgot Password" Button.
 > * The user creates an account.
@@ -34,7 +34,7 @@ https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOyp
 > * The user clicks the "Links to MyChart" icon to check their MyChart on Shannon's Website
 > * The user clicks the "Home" icon to return back to the home page.
 
-7: Architecture:
+## 7: Architecture:
 > * Packages:
 > > Python, SQL
 > * Frameworks:
