@@ -15,7 +15,7 @@ users to keep track of their progress.
 > * Riley:
 > > Widgets(Dashboard, Glance at Data), Telephone Conference, My Chart Links
 > * Clay:
-> > Dietary Tracker(Call To Schedule), Health Progress, Immediate Health History, Physical Therapy Guide
+> > Dietary Tracker, Call To Schedule, Health Progress, Immediate Health History, Physical Therapy Guide
 > * Cody:
 > > Map, Urgent Health Care Wait Times, COVID-Updates, Find My Doctor, Pharmacy Finder
 > * Mitchell:
