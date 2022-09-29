@@ -23,7 +23,8 @@ users to keep track of their progress.
 ## 4: UML Use Case Diagram:
 https://drive.google.com/file/d/1Q6U67ntSaC78TQd6301X9zXrgjy49k7t/view?usp=sharing
 
-## 5: UI Sketches: (aka storyboards/mocks) 
+## 5: UI Sketches:
+(aka storyboards/mocks) 
 https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOypwgI/edit?usp=sharing
 
 ## 6: Key use-cases:
