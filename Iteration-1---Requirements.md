@@ -1,7 +1,8 @@
 # Shannon Health App
 
 ## 1: Team Info: 
-5-Bit Coders, Mitchell Martin, Riley Arndt, Cody Digby, Clay Chasteen, Nick Diaz De Lope Diaz
+Team Name: 5-Bit Coders
+Team Members: Mitchell Martin, Riley Arndt, Cody Digby, Clay Chasteen, Nick Diaz De Lope Diaz
 
 ## 2: Vision Statement: 
 The vision for the Shannon Mobile Application is to allow users to be able to complete necessary tasks
