@@ -22,7 +22,6 @@ users to keep track of their progress.
 
 ## 4: UML Use Case Diagram:
 https://drive.google.com/file/d/1Q6U67ntSaC78TQd6301X9zXrgjy49k7t/view?usp=sharing
-![UML Diagram](file:///C:/Users/cdigby/Downloads/ShannonCaseDiagram.drawio.pdf)
 
 ## 5: UI Sketches:
 (aka storyboards/mocks) 
