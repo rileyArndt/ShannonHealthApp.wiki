@@ -29,6 +29,7 @@ https://drive.google.com/file/d/1Q6U67ntSaC78TQd6301X9zXrgjy49k7t/view?usp=shari
 ## 5: UI Sketches:
 (aka storyboards/mocks) 
 https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOypwgI/edit?usp=sharing
+![ShannonAppUIDesign](https://user-images.githubusercontent.com/114005617/193849604-8e824f75-b68e-4781-83bd-46ee51c3e499.jpg)
 
 ## 6: Key use-cases:
 > * The user logs into his account.
