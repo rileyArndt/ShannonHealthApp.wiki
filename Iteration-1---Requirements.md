@@ -34,6 +34,9 @@ https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOyp
 ## 6: Key use-cases:
 > * The user logs into his account.
 > * The user forgets his password. He selects the "Forgot Password" Button.
+> > Within the application, there will be a page, "Forgot Password", provided for the user
+> > to reset their password by entering their email and confirming a passcode which was sent
+> > to that specified email.
 > * The user creates an account.
 > * The user presses the "Help" icon to understand the website. (Chatbot)
 > > If a user doesn't understand how to use the application, we are implementing a chatbot,
