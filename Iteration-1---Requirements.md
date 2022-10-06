@@ -42,7 +42,7 @@ https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOyp
 > > > to that specified email.
 > * The user creates an account.
 > * The user presses the "Help" icon to understand the website. (Chatbot)
-      If a user doesn't understand how to use the application, we are implementing a chatbot,
+> > > If a user doesn't understand how to use the application, we are implementing a chatbot,
 > > > which will direct the user to where he is trying to search for within the application
 > > > by working with keywords.
 > * The user presses the "Profile" icon to update their contact information.
@@ -54,7 +54,7 @@ https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOyp
 > > > manipulating personal information from the hospital's database.
 > * The user clicks the "Links to MyChart" icon to check their MyChart on Shannon's Website
 > > > Similar to the "Pay Bill" function, a link will be provided that will send the user
-      to their MyChart without us manipulating personal information.
+> > > to their MyChart without us manipulating personal information.
 > * The user clicks the "Home" icon to return to the home page.
 
 ## 7: Architecture:
@@ -64,3 +64,4 @@ https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOyp
 > > Kivy, Google Collaborate, Shannon Website, Kivy Garden(OpenStreetMap),
 > * Components:
 > > Raspberry Pi
+
