@@ -33,25 +33,28 @@ https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOyp
 
 ## 6: Key use-cases:
 > * The user logs into his account.
+> > > The user will start on the "Login Page". He will need to either create an 
+> > > account or log in with his username and password to gain access to the
+> > > rest of the application's features.
 > * The user forgets his password. He selects the "Forgot Password" Button.
-> > Within the application, there will be a page, "Forgot Password", provided for the user
-> > to reset their password by entering their email and confirming a passcode which was sent
-> > to that specified email.
+> > > Within the application, there will be a page, "Forgot Password", provided for the user
+> > > to reset their password by entering their email and confirming a passcode which was sent
+> > > to that specified email.
 > * The user creates an account.
 > * The user presses the "Help" icon to understand the website. (Chatbot)
-> > If a user doesn't understand how to use the application, we are implementing a chatbot,
-> > which will direct the user to where he is trying to search for within the application
-> > by working with keywords.
+> > > If a user doesn't understand how to use the application, we are implementing a chatbot,
+> > > which will direct the user to where he is trying to search for within the application
+> > > by working with keywords.
 > * The user presses the "Profile" icon to update their contact information.
-> > There will be an option within the application to enable the user
-> > to edit information within their access to the system's database.
+> > > There will be an option within the application to enable the user
+> > > to edit information within their access to the system's database.
 > * The user clicks the "Pay Bill" icon to pay their bill on Shannon's Website.
-> > When a user wants to pay his bill, there will be a link that will send the user
-> > immediately to Shannon's website to pay their bills to avoid us from 
-> > manipulating personal information from the hospital's database.
+> > > When a user wants to pay his bill, there will be a link that will send the user
+> > > immediately to Shannon's website to pay their bills to avoid us from 
+> > > manipulating personal information from the hospital's database.
 > * The user clicks the "Links to MyChart" icon to check their MyChart on Shannon's Website
-> > Similar to the "Pay Bill" function, a link will be provided that will send the user
-> > to their MyChart without us manipulating personal information.
+> > > Similar to the "Pay Bill" function, a link will be provided that will send the user
+> > > to their MyChart without us manipulating personal information.
 > * The user clicks the "Home" icon to return to the home page.
 
 ## 7: Architecture:
