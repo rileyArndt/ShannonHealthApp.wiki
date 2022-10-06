@@ -36,7 +36,7 @@ https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOyp
 > * The user forgets his password. He selects the "Forgot Password" Button.
 > * The user creates an account.
 > * The user presses the "Help" icon to understand the website. (Chatbot)
-> > If a user doesn't understand how to use the application, we are implementing a chatbot,
+> > > If a user doesn't understand how to use the application, we are implementing a chatbot,
 > > > which will direct the user to where he is trying to search for within the application
 > > > by working with key words.
 > * The user presses the "Profile" icon to update their contact information.
