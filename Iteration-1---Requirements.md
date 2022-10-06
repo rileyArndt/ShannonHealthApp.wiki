@@ -41,6 +41,8 @@ https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOyp
 > > > to reset their password by entering their email and confirming a passcode which was sent
 > > > to that specified email.
 > * The user creates an account.
+> > > Within the application, the user will provide a valid email, username, and password.
+> > > Their information will be added to the database and the user will be transferred to the login page.
 > * The user presses the "Help" icon to understand the website. (Chatbot)
 > > > If a user doesn't understand how to use the application, we are implementing a chatbot,
 > > > which will direct the user to where he is trying to search for within the application
@@ -64,4 +66,3 @@ https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOyp
 > > Kivy, Google Collaborate, Shannon Website, Kivy Garden(OpenStreetMap),
 > * Components:
 > > Raspberry Pi
-
