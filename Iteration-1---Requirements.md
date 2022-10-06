@@ -43,7 +43,12 @@ https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOyp
 > > There will be an option within the application to enable the user
 > > to edit information within their access to the system's database.
 > * The user clicks the "Pay Bill" icon to pay their bill on Shannon's Website.
+> > When a user wants to pay his bill, there will be a link that will send the user
+> > immediately to Shannon's website to pay their bills to avoid us from 
+> > manipulating personal information from the hospital's database.
 > * The user clicks the "Links to MyChart" icon to check their MyChart on Shannon's Website
+> > Similar to the "Pay Bill" function, a link will be provided that will send the user
+> > to their MyChart without us manipulating personal information.
 > * The user clicks the "Home" icon to return back to the home page.
 
 ## 7: Architecture:
