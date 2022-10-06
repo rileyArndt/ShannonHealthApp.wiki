@@ -38,7 +38,7 @@ https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOyp
 > * The user presses the "Help" icon to understand the website. (Chatbot)
 > > If a user doesn't understand how to use the application, we are implementing a chatbot,
 > > which will direct the user to where he is trying to search for within the application
-> > by working with key words.
+> > by working with keywords.
 > * The user presses the "Profile" icon to update their contact information.
 > > There will be an option within the application to enable the user
 > > to edit information within their access to the system's database.
@@ -49,7 +49,7 @@ https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOyp
 > * The user clicks the "Links to MyChart" icon to check their MyChart on Shannon's Website
 > > Similar to the "Pay Bill" function, a link will be provided that will send the user
 > > to their MyChart without us manipulating personal information.
-> * The user clicks the "Home" icon to return back to the home page.
+> * The user clicks the "Home" icon to return to the home page.
 
 ## 7: Architecture:
 > * Packages:
