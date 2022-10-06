@@ -61,7 +61,7 @@ https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOyp
 
 ## 7: Architecture:
 > * Packages:
-> > Python, SQL
+> > Python, SQL(Database)
 > * Frameworks:
 > > Kivy, Google Collaborate, Shannon Website, Kivy Garden(OpenStreetMap),
 > * Components:
