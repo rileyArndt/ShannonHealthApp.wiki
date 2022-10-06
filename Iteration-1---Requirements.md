@@ -36,10 +36,12 @@ https://docs.google.com/presentation/d/1qUo9A3FULcH_fNfdgv7VACAPYC0Sed_NeVBcGOyp
 > * The user forgets his password. He selects the "Forgot Password" Button.
 > * The user creates an account.
 > * The user presses the "Help" icon to understand the website. (Chatbot)
-> > > If a user doesn't understand how to use the application, we are implementing a chatbot,
-> > > which will direct the user to where he is trying to search for within the application
-> > > by working with key words.
+> > If a user doesn't understand how to use the application, we are implementing a chatbot,
+> > which will direct the user to where he is trying to search for within the application
+> > by working with key words.
 > * The user presses the "Profile" icon to update their contact information.
+> > There will be an option within the application to enable the user
+> > to edit information within their access to the system's database.
 > * The user clicks the "Pay Bill" icon to pay their bill on Shannon's Website.
 > * The user clicks the "Links to MyChart" icon to check their MyChart on Shannon's Website
 > * The user clicks the "Home" icon to return back to the home page.
