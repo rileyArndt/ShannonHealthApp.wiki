@@ -1,4 +1,4 @@
-![](https://i.postimg.cc/fTp5Y1nr/Second-Attempt-Shannon-drawio.png)# Shannon Health App
+# Shannon Health App
 
 ## 1: Team Info: 
 Team Name: 5-Bit Coders  
@@ -22,10 +22,8 @@ users to keep track of their progress.
 > > User-Interface, Chatbot, Prescription Details(e.g. Prescription Cost, Notifications when a prescription Ready) 
 
 ## 4: UML Use Case Diagram:
-![ShannonCaseDiagram (1)](https://user-images.githubusercontent.com/114005617/193071252-f2a8a9e1-5aa7-4283-a373-ba1fd1fc9335.jpg)
-
-Link to Edit: https://drive.google.com/file/d/1Q6U67ntSaC78TQd6301X9zXrgjy49k7t/view?usp=sharing
-
+![](https://i.postimg.cc/fTp5Y1nr/Second-Attempt-Shannon-drawio.png)
+Link to Edit: https://tinyurl.com/2p984k68 (Thanks to tinyurl.com for shortened URL)
 ## 5: Key-Use-cases:
 
 > * The user logs into his account.
