@@ -1,4 +1,4 @@
-# Shannon Health App
+![](https://i.postimg.cc/fTp5Y1nr/Second-Attempt-Shannon-drawio.png)# Shannon Health App
 
 ## 1: Team Info: 
 Team Name: 5-Bit Coders  
