@@ -14,11 +14,11 @@ users to keep track of their progress.
 > Login Page, Links To My Chart, Credit Card Hand, Security Compliance
 * Riley:
 > > Widgets(Dashboard, Glance at Data), Telephone Conference, My Chart Links
-> * Clay:
+* Clay:
 > > Dietary Tracker, Call To Schedule, Health Progress, Immediate Health History, Physical Therapy Guide
-> * Cody:
+* Cody:
 > > Map, Urgent Health Care Wait Times, COVID-Updates, Find My Doctor, Pharmacy Finder
-> * Mitchell:
+* Mitchell:
 > > User-Interface, Chatbot, Prescription Details(e.g. Prescription Cost, Notifications when a prescription Ready) 
 
 ## 4: UML Use Case Diagram:
