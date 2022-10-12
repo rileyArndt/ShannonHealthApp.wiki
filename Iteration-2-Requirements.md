@@ -23,7 +23,9 @@ users to keep track of their progress.
 
 ## 4: UML Use Case Diagram:
 ![](https://i.postimg.cc/fTp5Y1nr/Second-Attempt-Shannon-drawio.png)
-Link to Edit: https://tinyurl.com/2p984k68 (Thanks to tinyurl.com for shortened URL)
+
+Link to Edit: https://tinyurl.com/2p984k68 
+(Thanks to tinyurl.com for shortened URL)
 ## 5: Key-Use-cases:
 
 > * The user logs into his account.
