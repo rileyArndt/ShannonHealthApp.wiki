@@ -12,7 +12,7 @@ users to keep track of their progress.
 ## 3: Feature List: 
 * Diaz:
 
-...Login Page, Links To My Chart, Credit Card Hand, Security Compliance
+> Login Page, Links To My Chart, Credit Card Hand, Security Compliance
 
 * Riley:
 ...Widgets(Dashboard, Glance at Data), Telephone Conference, My Chart Links
