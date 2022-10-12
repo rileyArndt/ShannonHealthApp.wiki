@@ -1,1 +1,32 @@
-https://github.com/edogdu/software-engineering-course.wiki.git
+# Shannon Health App
+
+## 1: Team Info: 
+Team Name: 5-Bit Coders  
+Team Members: Mitchell Martin, Riley Arndt, Cody Digby, Clay Chasteen, Nick Diaz De Lope Diaz
+
+## 2: Vision Statement: 
+The vision for the Shannon Mobile Application is to allow users to be able to complete necessary tasks
+without having to use the website. We want to provide the necessary features as well as add supplementary features for 
+users to keep track of their progress.
+
+## 3: Feature List: 
+* Diaz:
+> Login Page, Links To My Chart, Credit Card Hand, Security Compliance
+* Riley:
+...Widgets(Dashboard, Glance at Data), Telephone Conference, My Chart Links
+> * Clay:
+> > Dietary Tracker, Call To Schedule, Health Progress, Immediate Health History, Physical Therapy Guide
+> * Cody:
+> > Map, Urgent Health Care Wait Times, COVID-Updates, Find My Doctor, Pharmacy Finder
+> * Mitchell:
+> > User-Interface, Chatbot, Prescription Details(e.g. Prescription Cost, Notifications when a prescription Ready) 
+
+## 4: UML Use Case Diagram:
+![ShannonCaseDiagram (1)](https://user-images.githubusercontent.com/114005617/193071252-f2a8a9e1-5aa7-4283-a373-ba1fd1fc9335.jpg)
+
+https://drive.google.com/file/d/1Q6U67ntSaC78TQd6301X9zXrgjy49k7t/view?usp=sharing
+
+## 5: Key-Use-cases:
+
+## 6. Sequence Diagrams:
+![](https://raw.githubusercontent.com/rileyArndt/ShannonHealthApp/main/Chatbot.drawio.png)
