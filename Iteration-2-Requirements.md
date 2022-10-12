@@ -31,3 +31,5 @@ https://drive.google.com/file/d/1Q6U67ntSaC78TQd6301X9zXrgjy49k7t/view?usp=shari
 ## 6. Sequence Diagrams:
 ChatBot Sequence Diagram
 ![](https://raw.githubusercontent.com/rileyArndt/ShannonHealthApp/main/Chatbot.drawio.png)
+Login Sequence Diagram
+[Login-Sequence-Diagram.png](https://postimg.cc/kBjtQ7ND)
