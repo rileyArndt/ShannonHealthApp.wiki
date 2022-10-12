@@ -43,9 +43,6 @@ Link to Edit: https://tinyurl.com/2p984k68
 > > > If a user doesn't understand how to use the application, we are implementing a chatbot,
 > > > which will direct the user to where he is trying to search for within the application
 > > > by working with keywords.
-> * The user presses the "Profile" icon to update their contact information.
-> > > There will be an option within the application to enable the user
-> > > to edit information within their access to the system's database.
 > * The user clicks the "Pay Bill" icon to pay their bill on Shannon's Website.
 > > > When a user wants to pay his bill, there will be a link that will send the user
 > > > immediately to Shannon's website to pay their bills to avoid us from 
