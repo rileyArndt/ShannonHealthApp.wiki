@@ -13,7 +13,7 @@ users to keep track of their progress.
 * Diaz:
 > Login Page, Links To My Chart, Credit Card Hand, Security Compliance
 * Riley:
-...Widgets(Dashboard, Glance at Data), Telephone Conference, My Chart Links
+> > Widgets(Dashboard, Glance at Data), Telephone Conference, My Chart Links
 > * Clay:
 > > Dietary Tracker, Call To Schedule, Health Progress, Immediate Health History, Physical Therapy Guide
 > * Cody:
