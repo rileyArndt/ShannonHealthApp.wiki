@@ -32,4 +32,4 @@ https://drive.google.com/file/d/1Q6U67ntSaC78TQd6301X9zXrgjy49k7t/view?usp=shari
 ChatBot Sequence Diagram
 ![](https://raw.githubusercontent.com/rileyArndt/ShannonHealthApp/main/Chatbot.drawio.png)
 Login Sequence Diagram
-[Login-Sequence-Diagram.png](https://postimg.cc/kBjtQ7ND)
+![](https://i.postimg.cc/VkwBc6d9/Login-Sequence-Diagram.png)
