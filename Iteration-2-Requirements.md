@@ -23,8 +23,7 @@ users to keep track of their progress.
 
 ## 4: UML Use Case Diagram:
 ![ShannonCaseDiagram (1)](https://user-images.githubusercontent.com/114005617/193071252-f2a8a9e1-5aa7-4283-a373-ba1fd1fc9335.jpg)
-
-https://drive.google.com/file/d/1Q6U67ntSaC78TQd6301X9zXrgjy49k7t/view?usp=sharing
+Link to Edit: https://drive.google.com/file/d/1Q6U67ntSaC78TQd6301X9zXrgjy49k7t/view?usp=sharing
 
 ## 5: Key-Use-cases:
 
@@ -35,3 +34,4 @@ https://drive.google.com/file/d/1Q6U67ntSaC78TQd6301X9zXrgjy49k7t/view?usp=shari
 
 ### Login Sequence Diagram
 ![](https://i.postimg.cc/VkwBc6d9/Login-Sequence-Diagram.png)
+Link to Edit: https://lucid.app/lucidchart/1d2e6845-daf3-4e81-92f8-9258cf07f524/edit?viewport_loc=-284%2C305%2C2119%2C1428%2C0_0&invitationId=inv_630cb30c-c9fd-4409-bbf3-49d25be46c2f#
