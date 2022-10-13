@@ -45,6 +45,12 @@ Link to Edit: https://tinyurl.com/2p984k68
 ### Login Sequence Diagram
 ![](https://i.postimg.cc/VkwBc6d9/Login-Sequence-Diagram.png)
 
+
+### Payment Sequence Diagram
+![Untitled Diagram (3)](https://user-images.githubusercontent.com/114005617/195723486-1b642e8b-6013-46b1-93d7-93ec34de0ff4.jpg)
+
+
+
 Link to Edit: https://lucid.app/lucidchart/1d2e6845-daf3-4e81-92f8-9258cf07f524/edit?viewport_loc=-284%2C305%2C2119%2C1428%2C0_0&invitationId=inv_630cb30c-c9fd-4409-bbf3-49d25be46c2f#
 
 ## 7. Architecture
