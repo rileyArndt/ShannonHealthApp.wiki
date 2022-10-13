@@ -49,5 +49,5 @@ Link to Edit: https://lucid.app/lucidchart/1d2e6845-daf3-4e81-92f8-9258cf07f524/
 
 ## 7. Architecture
 
-The fundamental part of our system is the screen manager. The screen manager is responsible for containing all of the screens of our system and allows the user to switch through multiple screens through
-a button/swipe.
+The fundamental part of our system is the screen manager. The Screen Manager is responsible for containing all of the screens of our system and allows the user to switch through multiple screens through
+a button/swipe. Following, each screen will be responsible for providing the services needed for the user to perform the tasks needed by the user. For example, our Chat Screen will be responsible for providing easy access for a user to go to their needed pages or even external websites that the app may not be able to provide.  
