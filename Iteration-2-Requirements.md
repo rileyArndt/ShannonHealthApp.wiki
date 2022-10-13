@@ -36,7 +36,6 @@ Link to Edit: https://tinyurl.com/2p984k68
 | The user clicks the "Pay Bill" icon to pay their bill on Shannon's Website. | When a user wants to pay his bill, there will be a link that will send the user immediately to Shannon's website to pay their bills to avoid us from manipulating personal information from the hospital's database.
 | The user clicks the "Links to MyChart" icon to check their MyChart on Shannon's Website | Similar to the "Pay Bill" function, a link will be provided that will send the user to their MyChart without us manipulating personal information. |
 
-> * The user clicks the "Home" icon to return to the home page.
 
 ## 6. Sequence Diagrams:
 ### ChatBot Sequence Diagram
