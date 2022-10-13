@@ -34,9 +34,7 @@ Link to Edit: https://tinyurl.com/2p984k68
 | The user creates an account. | Within the application, the user will provide a valid email, username, and password. The information will be added to the database and the user will be transferred to the login page.
 | The user presses the "Help" icon to understand the website. (Chatbot) | If a user doesn't understand how to use the application, we are implementing a chatbot, which will direct the user to where he is trying to search for within the application by working with keywords.
 | The user clicks the "Pay Bill" icon to pay their bill on Shannon's Website. | When a user wants to pay his bill, there will be a link that will send the user immediately to Shannon's website to pay their bills to avoid us from manipulating personal information from the hospital's database.
-| The user clicks the "Links to MyChart" icon to check their MyChart on Shannon's Website |
-Similar to the "Pay Bill" function, a link will be provided that will send the user
-to their MyChart without us manipulating personal information. |
+| The user clicks the "Links to MyChart" icon to check their MyChart on Shannon's Website | Similar to the "Pay Bill" function, a link will be provided that will send the user to their MyChart without us manipulating personal information. |
 
 > * The user clicks the "Home" icon to return to the home page.
 
