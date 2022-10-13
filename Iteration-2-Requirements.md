@@ -27,6 +27,11 @@ users to keep track of their progress.
 Link to Edit: https://tinyurl.com/2p984k68 
 (Thanks to tinyurl.com for shortened URL)
 ## 5: Key-Use-cases:
+| Use Case | Description
+|   :--:   |   :--:
+| The user logs into his account. | The user will start on the "Login Page". He will need to either create an 
+account or log in with his username and password to gain access to the
+|          |
 
 > * The user logs into his account.
 > > > The user will start on the "Login Page". He will need to either create an 
