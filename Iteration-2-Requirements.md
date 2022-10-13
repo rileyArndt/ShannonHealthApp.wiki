@@ -32,8 +32,7 @@ Link to Edit: https://tinyurl.com/2p984k68
 | The user logs into his account. | The user will start on the "Login Page". He will need to either create an account or log in with his username and password to gain access to the main page rest of the application's features. 
 | The user forgets his password. He selects the "Forgot Password" Button. | Within the application, there will be a page, "Forgot Password", provided for the user to reset their password by entering their email and confirming a passcode which was sent to that specified email. 
 | The user creates an account. | Within the application, the user will provide a valid email, username, and password. The information will be added to the database and the user will be transferred to the login page.
-| The user presses the "Help" icon to understand the website. (Chatbot) | If a user doesn't understand how to use the application, we are implementing a chatbot,
-which will direct the user to where he is trying to search for within the application by working with keywords.
+| The user presses the "Help" icon to understand the website. (Chatbot) | If a user doesn't understand how to use the application, we are implementing a chatbot, which will direct the user to where he is trying to search for within the application by working with keywords.
 | The user clicks the "Pay Bill" icon to pay their bill on Shannon's Website. | When a user wants to pay his bill, there will be a link that will send the user immediately to Shannon's website to pay their bills to avoid us from manipulating personal information from the hospital's database.
 | The user clicks the "Links to MyChart" icon to check their MyChart on Shannon's Website |
 Similar to the "Pay Bill" function, a link will be provided that will send the user
