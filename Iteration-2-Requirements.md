@@ -58,8 +58,14 @@ Link to Edit: https://lucid.app/lucidchart/1d2e6845-daf3-4e81-92f8-9258cf07f524/
 
 ## 7. Architecture
 
-The fundamental part of our system is the screen manager. The Screen Manager is responsible for containing all of the screens of our system and allows the user to switch through multiple screens through
-a button/swipe. Following, each screen will be responsible for providing the services needed for the user to perform the tasks needed by the user. While each screen inherits from the Screen Class, every screen will use different functions necessary for what the user needs. 
+The fundamental part of our system is the MainApp class, which is responsible for building and running the app as a whole and manages settings that will be displayed throughout the entire system. Under the MainApp is our Screen Manager. This component is responsible for containing all of the screens of our system and allows the user to switch through multiple screens through a button/swipe. Following, each screen will be responsible for providing the services needed for the user to perform the tasks needed by the user. While each screen inherits from the Screen Class, every screen will use different functions necessary for what the user needs. 
+The Login Page will be responsible for making sure the user can be authenticated through our database as well 
+as well as creating their account.
+The Main Screen will be responsible for displaying accessibility to all the other functions/screens
+of the system.
+The Location Screen will be responsible for displaying the user's nearest facilities to
+the Shannon Hospital.
+
 
 ## 8. UML Class Diagram
 ![](https://i.postimg.cc/Vvy0RD09/Shannon-drawio.png)
