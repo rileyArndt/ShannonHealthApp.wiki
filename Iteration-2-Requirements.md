@@ -60,3 +60,6 @@ Link to Edit: https://lucid.app/lucidchart/1d2e6845-daf3-4e81-92f8-9258cf07f524/
 
 The fundamental part of our system is the screen manager. The Screen Manager is responsible for containing all of the screens of our system and allows the user to switch through multiple screens through
 a button/swipe. Following, each screen will be responsible for providing the services needed for the user to perform the tasks needed by the user. While each screen inherits from the Screen Class, every screen will use different functions necessary for what the user needs. 
+
+## 8. UML Class Diagram
+
