@@ -62,6 +62,6 @@ The second layer represents the business functionality of our system.
 ![](https://i.postimg.cc/QM1hgLw0/apparchitecture.png)
 
 ## 8. UML Class Diagram
-**Please add the Telemedicine and Search Diagrams to this diagram!**
+# **Please add the Telemedicine and Search Diagrams to this diagram!**
 https://app.diagrams.net/#Hmmartin46%2Fgithubtest%2Fmain%2FShannon.drawio
 ![](https://i.postimg.cc/Vvy0RD09/Shannon-drawio.png)
