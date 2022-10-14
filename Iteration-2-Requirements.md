@@ -75,6 +75,10 @@ The persistent layer is responsible for the communication between the applicatio
 database. The Login Screen will use the MySQL connector in order to access the AWS Database
 , that way we will be able to obtain, insert, and delete records from our system.
 
+The database layer is where all our records are stored. On the Telemedicine Screen, we will
+need to use the user's location stored in our database in order to find the closest
+facility that provides mobile communication for the user.
+
 ![](https://i.postimg.cc/QM1hgLw0/apparchitecture.png)
 
 ## 8. UML Class Diagram
