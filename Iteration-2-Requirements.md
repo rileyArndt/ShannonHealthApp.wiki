@@ -91,3 +91,6 @@ Layered Architecture Design Pattern
 # **Please add the Telemedicine and Search Diagrams to this diagram! (10/14/2022 3:16 PM)**
 https://app.diagrams.net/#Hmmartin46%2Fgithubtest%2Fmain%2FShannon.drawio
 ![](https://i.postimg.cc/Vvy0RD09/Shannon-drawio.png)
+
+## 10. Project Timeline
+![](https://i.postimg.cc/xTVLDZwH/backlogg.png)
