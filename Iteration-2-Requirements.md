@@ -78,5 +78,6 @@ information on their purchases with the Shannon Hospital.
 
 
 ## 8. UML Class Diagram
-**Please add the Telemedicine and Search Diagrams to both of these!**
+**Please add the Telemedicine and Search Diagrams to this diagram!**
+https://app.diagrams.net/#Hmmartin46%2Fgithubtest%2Fmain%2FShannon.drawio
 ![](https://i.postimg.cc/Vvy0RD09/Shannon-drawio.png)
