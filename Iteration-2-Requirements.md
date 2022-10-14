@@ -57,6 +57,8 @@ Link to Edit: https://lucid.app/lucidchart/1d2e6845-daf3-4e81-92f8-9258cf07f524/
 ![](https://i.postimg.cc/YS2xkmTQ/image-1.png)
 
 ## 7. Architecture
+
+### Summary
 The presentation layer is responsible for the user interface functionality for the application,
 the Kivy module provides a graphical interface for the user to interact with and the mobile app
 is the way for the user to communicate with the system.
@@ -79,7 +81,11 @@ The database layer is where all our records are stored. On the Telemedicine Scre
 need to use the user's location stored in our database in order to find the closest
 facility that provides mobile communication for the user.
 
+### Architectural Design
+Layered Architecture Design Pattern
+
 ![](https://i.postimg.cc/QM1hgLw0/apparchitecture.png)
+
 
 ## 8. UML Class Diagram
 # **Please add the Telemedicine and Search Diagrams to this diagram! (10/14/2022 3:16 PM)**
