@@ -62,4 +62,4 @@ The fundamental part of our system is the screen manager. The Screen Manager is 
 a button/swipe. Following, each screen will be responsible for providing the services needed for the user to perform the tasks needed by the user. While each screen inherits from the Screen Class, every screen will use different functions necessary for what the user needs. 
 
 ## 8. UML Class Diagram
-
+![](https://i.postimg.cc/Vvy0RD09/Shannon-drawio.png)
