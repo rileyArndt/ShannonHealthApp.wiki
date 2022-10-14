@@ -58,8 +58,8 @@ Link to Edit: https://lucid.app/lucidchart/1d2e6845-daf3-4e81-92f8-9258cf07f524/
 
 ## 7. Architecture
 
-![](https://i.postimg.cc/prCR4DJ7/architecturalview.png)
-
+The second layer represents the business functionality of our system.
+![](https://i.postimg.cc/rFSgxfwM/image.png)
 
 ## 8. UML Class Diagram
 **Please add the Telemedicine and Search Diagrams to this diagram!**
