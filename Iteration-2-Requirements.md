@@ -57,8 +57,24 @@ Link to Edit: https://lucid.app/lucidchart/1d2e6845-daf3-4e81-92f8-9258cf07f524/
 ![](https://i.postimg.cc/YS2xkmTQ/image-1.png)
 
 ## 7. Architecture
+The presentation layer is responsible for the user interface functionality for the application,
+the Kivy module provides a graphical interface for the user to interact with and the mobile app
+is the way for the user to communicate with the system.
 
-The second layer represents the business functionality of our system.
+The services layer is responsible for providing assistance to other applications and 
+conveys the business functionality for the system. The Chatbot is responsible for helping
+the user navigate the application as well as providing them direct access to features from
+the Shannon Hospital and even redirecting them to their page.
+
+The business logic layer is responsible for the main functionality of the system and shows how
+the services work with the system. The Search Providers functionality will be responsible for
+collecting data on the user's location as well as forwarding their information to Google Maps
+in order to find the nearest locations to a Shannon facility for that user. 
+
+The persistent layer is responsible for the communication between the application and the
+database. The Login Screen will use the MySQL connector in order to access the AWS Database
+, that way we will be able to obtain, insert, and delete records from our system.
+
 ![](https://i.postimg.cc/QM1hgLw0/apparchitecture.png)
 
 ## 8. UML Class Diagram
