@@ -81,9 +81,6 @@ The database layer is where all our records are stored. On the Telemedicine Scre
 need to use the user's location stored in our database in order to find the closest
 facility that provides mobile communication for the user.
 
-Whenever there is a problem with one layer, only the adjacent layer will be affected. For example,
-if there is a problem with the AWS Database, MYSQL will end up being affected but the user interface
-and the application will still be able to be initiated.
 
 ### Architectural Design
 Layered Architecture Design Pattern
