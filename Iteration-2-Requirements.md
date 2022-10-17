@@ -64,6 +64,8 @@ Links to MyChart Sequence Diagram
 
 ![Untitled Diagram](https://user-images.githubusercontent.com/114005617/196202841-499a0fc3-e27c-453e-97bb-d7487485de37.jpg)
 
+![Capture2](https://user-images.githubusercontent.com/114168372/196231419-7e620b8f-d299-42fc-aeff-35ac14cf9366.PNG)
+
 ## 7. Architecture
 
 ### Summary
