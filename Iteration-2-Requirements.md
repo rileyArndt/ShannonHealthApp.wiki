@@ -60,6 +60,10 @@ Links to MyChart Sequence Diagram
 
 ![Capture](https://user-images.githubusercontent.com/114168372/196181505-c6e7b2c1-df58-4805-a54c-9c108fdb26ac.PNG)
 
+### Telemedicine Sequence Diagram
+
+![Untitled Diagram](https://user-images.githubusercontent.com/114005617/196202841-499a0fc3-e27c-453e-97bb-d7487485de37.jpg)
+
 ## 7. Architecture
 
 ### Summary
