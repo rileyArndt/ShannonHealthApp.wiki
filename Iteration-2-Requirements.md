@@ -113,7 +113,7 @@ Layered Architecture Design Pattern
 ### Perscription Class Diagram
 ![](https://i.postimg.cc/G2g4wS76/perwsc-drawio.png)
 
-### Full Diagram
+### Full Diagram (Delete when the class diagrams are finished. 10/18/2022)
 https://app.diagrams.net/#Hmmartin46%2Fgithubtest%2Fmain%2FShannon.drawio
 ![UMLcaseDiagram](https://user-images.githubusercontent.com/114168372/196236884-71220299-2cba-4572-bd6c-3fa7552af8f9.PNG)
 
