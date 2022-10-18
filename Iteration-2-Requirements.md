@@ -107,6 +107,9 @@ Layered Architecture Design Pattern
 ### Map Class Diagram
 ![](https://i.postimg.cc/9MMwbGrP/UMLClass-Map-drawio-1.png)
 
+### Login Class Diagram
+![](https://i.postimg.cc/1389vJH3/UMLLogin-Class-drawio.png)
+
 https://app.diagrams.net/#Hmmartin46%2Fgithubtest%2Fmain%2FShannon.drawio
 ![UMLcaseDiagram](https://user-images.githubusercontent.com/114168372/196236884-71220299-2cba-4572-bd6c-3fa7552af8f9.PNG)
 
