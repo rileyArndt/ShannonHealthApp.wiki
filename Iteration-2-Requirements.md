@@ -36,6 +36,7 @@ Link to Edit: https://tinyurl.com/2p984k68
 | The user presses the "Help" icon to understand the website. (Chatbot) | If a user doesn't understand how to use the application, we are implementing a chatbot, which will direct the user to where he is trying to search for within the application by working with keywords.
 | The user clicks the "Pay Bill" icon to pay their bill on Shannon's Website. | When a user wants to pay his bill, there will be a link that will send the user immediately to Shannon's website to pay their bills to avoid us from manipulating personal information from the hospital's database.
 | The user clicks the "Links to MyChart" icon to check their MyChart on Shannon's Website | Similar to the "Pay Bill" function, a link will be provided that will send the user to their MyChart without us manipulating personal information. |
+| The user 
 
 
 ## 6. Sequence Diagrams:
@@ -105,4 +106,5 @@ https://app.diagrams.net/#Hmmartin46%2Fgithubtest%2Fmain%2FShannon.drawio
 ![UMLcaseDiagram](https://user-images.githubusercontent.com/114168372/196236884-71220299-2cba-4572-bd6c-3fa7552af8f9.PNG)
 
 ## 10. Project Timeline
+![](https://i.postimg.cc/LXX8r2zk/shannon.png)
 ![](https://i.postimg.cc/xTVLDZwH/backlogg.png)
