@@ -35,8 +35,7 @@ Link to Edit: https://drive.google.com/file/d/13Jlt0m8K9XZpRSMLROuds9TxAOhImMYJ/
 | The user presses the "Help" icon to understand the website. (Chatbot) | If a user doesn't understand how to use the application, we are implementing a chatbot, which will direct the user to where he is trying to search for within the application by working with keywords.
 | The user clicks the "Pay Bill" icon to pay their bill on Shannon's Website. | When a user wants to pay his bill, there will be a link that will send the user immediately to Shannon's website to pay their bills to avoid us from manipulating personal information from the hospital's database.
 | The user clicks the "Links to MyChart" icon to check their MyChart on Shannon's Website | Similar to the "Pay Bill" function, a link will be provided that will send the user to their MyChart without us manipulating personal information. |
-| The user clicks the "Prescriptions" icon to check for available medication he needs. | If a user wants to check if he needs refills on his medication
-or even check if he could request other prescriptions. |
+| The user clicks the "Prescriptions" icon to check for available medication he needs. | If a user wants to check if he needs refills on his medication or even check if he could request other prescriptions. |
 
 
 ## 6. Sequence Diagrams:
