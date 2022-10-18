@@ -102,7 +102,7 @@ Layered Architecture Design Pattern
 ## 8. UML Class Diagram
 
 https://app.diagrams.net/#Hmmartin46%2Fgithubtest%2Fmain%2FShannon.drawio
-![](https://i.postimg.cc/Vvy0RD09/Shannon-drawio.png)
+![UMLcaseDiagram](https://user-images.githubusercontent.com/114168372/196236884-71220299-2cba-4572-bd6c-3fa7552af8f9.PNG)
 
 ## 10. Project Timeline
 ![](https://i.postimg.cc/xTVLDZwH/backlogg.png)
