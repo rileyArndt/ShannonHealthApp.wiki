@@ -25,7 +25,7 @@ users to keep track of their progress.
 
 ![UMLcase](https://user-images.githubusercontent.com/114168372/196474747-e301ec85-4d34-4b30-8d98-3164dee5e445.png)
 
-Link to Edit: https://tinyurl.com/2p984k68 
+Link to Edit: https://drive.google.com/file/d/13Jlt0m8K9XZpRSMLROuds9TxAOhImMYJ/view?usp=sharing
 (Thanks to tinyurl.com for shortened URL)
 ## 5: Key-Use-cases:
 | Use Case | Description |
