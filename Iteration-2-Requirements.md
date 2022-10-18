@@ -102,7 +102,7 @@ Layered Architecture Design Pattern
 ## 8. UML Class Diagram
 
 ### Chatbot Class Diagram
-![](https://i.postimg.cc/Dwh7bHvK/Chatbot-Class-drawio.png)
+![](https://i.postimg.cc/fyNnGSg0/Chatbot-Class-drawio-2.png)
 
 ### Map Class Diagram
 ![](https://i.postimg.cc/9MMwbGrP/UMLClass-Map-drawio-1.png)
