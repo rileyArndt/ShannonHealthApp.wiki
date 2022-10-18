@@ -107,4 +107,3 @@ https://app.diagrams.net/#Hmmartin46%2Fgithubtest%2Fmain%2FShannon.drawio
 
 ## 10. Project Timeline
 ![](https://i.postimg.cc/LXX8r2zk/shannon.png)
-![](https://i.postimg.cc/xTVLDZwH/backlogg.png)
