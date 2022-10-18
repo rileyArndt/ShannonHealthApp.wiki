@@ -22,8 +22,7 @@ users to keep track of their progress.
 > > User-Interface, Chatbot, Prescription Details(e.g. Prescription Cost, Notifications when a prescription Ready) 
 
 ## 4: UML Use Case Diagram:
-
-![UMLcase](https://user-images.githubusercontent.com/114168372/196474747-e301ec85-4d34-4b30-8d98-3164dee5e445.png)
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/114004962/196487966-eb930a20-3be5-49fc-b228-8f612f0512ff.png)
 
 Link to Edit: https://drive.google.com/file/d/13Jlt0m8K9XZpRSMLROuds9TxAOhImMYJ/view?usp=sharing
 (Thanks to tinyurl.com for shortened URL)
