@@ -23,7 +23,7 @@ users to keep track of their progress.
 
 ## 4: UML Use Case Diagram:
 
-![UMLcaseDiagram](https://user-images.githubusercontent.com/114168372/196236884-71220299-2cba-4572-bd6c-3fa7552af8f9.PNG)
+![UMLcase](https://user-images.githubusercontent.com/114168372/196474747-e301ec85-4d34-4b30-8d98-3164dee5e445.png)
 
 Link to Edit: https://tinyurl.com/2p984k68 
 (Thanks to tinyurl.com for shortened URL)
