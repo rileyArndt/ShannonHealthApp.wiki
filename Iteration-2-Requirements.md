@@ -119,4 +119,7 @@ https://app.diagrams.net/#Hmmartin46%2Fgithubtest%2Fmain%2FShannon.drawio
 
 ## 10. Project Timeline
 ![](https://i.postimg.cc/xT2tjMHx/Shannon-Task-Timeline-Task-Keys.png)
+
+![Task Timeline](https://user-images.githubusercontent.com/114168372/196577979-40444683-05b5-4dc2-91f7-3ecb53010690.PNG)
+
 https://docs.google.com/spreadsheets/d/17ipawB13M2VNgi1GqFRPLNx-1UGRU7JTkCqnjE5l4Ss/edit#gid=1890408533
