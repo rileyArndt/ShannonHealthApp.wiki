@@ -102,7 +102,7 @@ Layered Architecture Design Pattern
 ## 8. UML Class Diagram
 
 ### Chatbot Class Diagram
-![](https://i.postimg.cc/fyNnGSg0/Chatbot-Class-drawio-2.png)
+![](https://i.postimg.cc/FHWd1xMC/Real-Chatbot-drawio-3.png)
 
 ### Map Class Diagram
 ![](https://i.postimg.cc/9MMwbGrP/UMLClass-Map-drawio-1.png)
@@ -111,7 +111,7 @@ Layered Architecture Design Pattern
 ![](https://i.postimg.cc/1389vJH3/UMLLogin-Class-drawio.png)
 
 ### Prescription Class Diagram
-![](https://i.postimg.cc/XqjbcNnx/Perscription-drawio-1.png)
+![](https://i.postimg.cc/W3P24F1f/Chatbot-drawio-2.png)
 
 ### Full Diagram (Delete when the class diagrams are finished. 10/18/2022)
 https://app.diagrams.net/#Hmmartin46%2Fgithubtest%2Fmain%2FShannon.drawio
