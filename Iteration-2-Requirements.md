@@ -111,7 +111,7 @@ Layered Architecture Design Pattern
 ![](https://i.postimg.cc/1389vJH3/UMLLogin-Class-drawio.png)
 
 ### Prescription Class Diagram
-![](https://i.postimg.cc/G2g4wS76/perwsc-drawio.png)
+![](https://i.postimg.cc/XqjbcNnx/Perscription-drawio-1.png)
 
 ### Full Diagram (Delete when the class diagrams are finished. 10/18/2022)
 https://app.diagrams.net/#Hmmartin46%2Fgithubtest%2Fmain%2FShannon.drawio
