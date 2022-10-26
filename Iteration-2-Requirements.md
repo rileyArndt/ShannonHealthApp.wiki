@@ -40,7 +40,7 @@ Link to Edit: https://drive.google.com/file/d/13Jlt0m8K9XZpRSMLROuds9TxAOhImMYJ/
 
 ## 6. Sequence Diagrams:
 ### ChatBot Sequence Diagram
-![](https://raw.githubusercontent.com/rileyArndt/ShannonHealthApp/main/Chatbot.drawio.png)
+![](https://i.postimg.cc/YqhD0ty1/chatbotseq-drawio.png)
 
 
 ### Login Sequence Diagram
