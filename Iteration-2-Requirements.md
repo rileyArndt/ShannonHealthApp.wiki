@@ -95,8 +95,7 @@ facility that provides mobile communication for the user.
 
 ### Architectural Design
 Layered Architecture Design Pattern
-
-![](https://i.postimg.cc/W4s072mH/Shannon-Architecture-drawio-1.png)
+![](https://i.postimg.cc/7LpGWwS4/Shannon-Architecture-drawio-3.png)
 
 
 ## 8. UML Class Diagram
