@@ -106,7 +106,7 @@ Layered Architecture Design Pattern
 ![](https://i.postimg.cc/FHWd1xMC/Real-Chatbot-drawio-3.png)
 
 ### Map Class Diagram
-![](https://i.postimg.cc/9MMwbGrP/UMLClass-Map-drawio-1.png)
+![](https://i.postimg.cc/KvZP28Dj/Map-Class-Diagram-drawio.png)
 
 ### Login Class Diagram
 ![](https://i.postimg.cc/qvGdD5vR/Shannon-drawio-1.png)
