@@ -44,7 +44,8 @@ Link to Edit: https://drive.google.com/file/d/13Jlt0m8K9XZpRSMLROuds9TxAOhImMYJ/
 
 
 ### Login Sequence Diagram
-![](https://i.postimg.cc/VkwBc6d9/Login-Sequence-Diagram.png)
+![Login Sequence Diagram](https://user-images.githubusercontent.com/114168236/198354898-21fd6d46-26df-49fa-9ae5-30abb066b4b3.jpeg)
+
 
 
 ### Payment Sequence Diagram
