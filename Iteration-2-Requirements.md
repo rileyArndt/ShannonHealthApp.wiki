@@ -113,9 +113,6 @@ Layered Architecture Design Pattern
 ### Prescription Class Diagram
 ![](https://i.postimg.cc/W3P24F1f/Chatbot-drawio-2.png)
 
-### Full Diagram (Delete when the class diagrams are finished. 10/18/2022)
-https://app.diagrams.net/#Hmmartin46%2Fgithubtest%2Fmain%2FShannon.drawio
-![UMLcaseDiagram](https://user-images.githubusercontent.com/114168372/196236884-71220299-2cba-4572-bd6c-3fa7552af8f9.PNG)
 
 ## 10. Project Timeline
 ![](https://i.postimg.cc/xT2tjMHx/Shannon-Task-Timeline-Task-Keys.png)
