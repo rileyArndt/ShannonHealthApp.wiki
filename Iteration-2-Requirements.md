@@ -56,7 +56,7 @@ Link to Edit: https://drive.google.com/file/d/13Jlt0m8K9XZpRSMLROuds9TxAOhImMYJ/
 Link to Edit: https://lucid.app/lucidchart/1d2e6845-daf3-4e81-92f8-9258cf07f524/edit?viewport_loc=-284%2C305%2C2119%2C1428%2C0_0&invitationId=inv_630cb30c-c9fd-4409-bbf3-49d25be46c2f#
 
 ### Map Sequence Diagram
-![](https://i.postimg.cc/YS2xkmTQ/image-1.png)
+[![](https://i.postimg.cc/YS2xkmTQ/image-1.png)](https://i.postimg.cc/KvZP28Dj/Map-Class-Diagram-drawio.png)
 
 Links to MyChart Sequence Diagram
 
