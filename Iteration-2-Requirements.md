@@ -108,7 +108,7 @@ Layered Architecture Design Pattern
 ![](https://i.postimg.cc/9MMwbGrP/UMLClass-Map-drawio-1.png)
 
 ### Login Class Diagram
-![](https://i.postimg.cc/1389vJH3/UMLLogin-Class-drawio.png)
+![](https://i.postimg.cc/qvGdD5vR/Shannon-drawio-1.png)
 
 ### Prescription Class Diagram
 ![](https://i.postimg.cc/W3P24F1f/Chatbot-drawio-2.png)
