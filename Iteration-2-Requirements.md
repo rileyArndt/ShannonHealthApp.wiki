@@ -64,7 +64,7 @@ Links to MyChart Sequence Diagram
 
 ### Telemedicine Sequence Diagram
 
-![Untitled Diagram](https://user-images.githubusercontent.com/114005617/196202841-499a0fc3-e27c-453e-97bb-d7487485de37.jpg)
+![Telemed Sequence Diagram (2)](https://user-images.githubusercontent.com/114005617/198493063-97a6821f-e12b-4779-86bc-df7f32329401.jpg)
 
 ![](https://i.postimg.cc/cH6gGkXB/providersearchseqw-drawio.png)
 
