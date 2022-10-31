@@ -53,7 +53,7 @@ Multi-tiered Healthcare Application with multiple sub uses
      h. Legal Goals of this system should be to maintain a secure and safe environment that succeeds 
         in maintaining user confidentiality. 
 
-iv. System Models
+**iv. System Models**
 
 # 4 Glossary
 
