@@ -40,8 +40,8 @@ The Scope of this project is to have and maintain an easy one to one connection 
      g. Packaging The packaging and delivery of this software will be in the form of a mobile phone application,
         the goal of this application is to be available in IOS and Android. 
 
-     h. Legal Goals of this system should be to maintain a secure and safe environment that succeeds in maintaining user 
-        confidentiality. 
+     h. Legal Goals of this system should be to maintain a secure and safe environment that succeeds in maintaining 
+        user confidentiality. 
 
 iv. System Models
 
