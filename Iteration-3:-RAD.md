@@ -1,7 +1,7 @@
 # 1 Introduction
 Hello and Welcome the Shannon Health app your navigational guide to an enhanced Shannon Experience. 
 
-**Purpose of System**
+**i. Purpose of System**
 
 The Purpose of the Shannon Health app is to provide the user with an accessible easy to use interface; 
 that allows them to manage their Health and time with Shannon Medical. 
