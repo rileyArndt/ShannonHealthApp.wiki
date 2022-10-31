@@ -3,7 +3,8 @@ Hello and Welcome the Shannon Health app your navigational guide to an enhanced 
 
 **Purpose of System**
 
-The Purpose of the Shannon Health app is to provide the user with an accessible easy to use interface; that allows them to manage their Health and time with Shannon Medical. 
+The Purpose of the Shannon Health app is to provide the user with an accessible easy to use interface; 
+that allows them to manage their Health and time with Shannon Medical. 
 
 **ii. Scope**
 The Scope of this project is to have and maintain an easy one to one connection with the patient and their Care Provider
@@ -28,22 +29,19 @@ The Scope of this project is to have and maintain an easy one to one connection 
 
      c. Performance
 
-     d. Supportability The goal of this application is to be easily understandable, and easily maintained. The app should be easy to change and dynamic 
-        in nature.
+     d. Supportability The goal of this application is to be easily understandable, and easily maintained. 
+        The app should be easy to change and dynamic in nature.
 
 
      e. Implementation
 
      f. Interface The interface of this Application will be created using the Python Plug-in Kivy. 
 
-     g. Packaging
+     g. Packaging The packaging and delivery of this software will be in the form of a mobile phone application,
+        the goal of this application is to be available in IOS and Android. 
 
-     The packaging and delivery of this software will be in the form of a mobile phone application, the goal of this application is to be available 
-in IOS and Android. 
-
-h. Legal
-
-Goals of this system should be to maintain a secure and safe environment that succeeds in maintaining user confidentiality. 
+     h. Legal Goals of this system should be to maintain a secure and safe environment that succeeds in maintaining user 
+        confidentiality. 
 
 iv. System Models
 
