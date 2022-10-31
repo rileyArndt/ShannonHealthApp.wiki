@@ -15,7 +15,9 @@ The Scope of this project is to have and maintain an easy one to one connection 
 
 **iii. Objectives**
 - Create User Interface
-- 
+- Create easy navigation
+- Create navigable secondary pages within the app
+- Combine pages into one fluid system
 # 2 Current System
 # 3 Proposed System
 **Overview**
