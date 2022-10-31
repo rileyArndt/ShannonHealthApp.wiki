@@ -22,26 +22,23 @@ The Scope of this project is to have and maintain an easy one to one connection 
 
 **ii. Functional Requirements**
 
-a. usability
+     a. usability
 
-b. Reliability
+     b. Reliability
 
-c. Performance
+     c. Performance
 
-d. Supportability
+     d. Supportability The goal of this application is to be easily understandable, and easily maintained. The app should be easy to change and dynamic 
+        in nature.
 
-The goal of this application is to be easily understandable, and easily maintained. The app should be easy to change and dynamic in nature.
 
+     e. Implementation
 
-e. Implementation
+     f. Interface The interface of this Application will be created using the Python Plug-in Kivy. 
 
-f. Interface
+     g. Packaging
 
-The interface of this Application will be created using the Python Plug-in Kivy. 
-
-g. Packaging
-
-The packaging and delivery of this software will be in the form of a mobile phone application, the goal of this application is to be available 
+     The packaging and delivery of this software will be in the form of a mobile phone application, the goal of this application is to be available 
 in IOS and Android. 
 
 h. Legal
