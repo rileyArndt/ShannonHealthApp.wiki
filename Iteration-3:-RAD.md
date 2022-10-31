@@ -30,13 +30,23 @@ c. Performance
 
 d. Supportability
 
+The goal of this application is to be easily understandable, and easily maintained. The app should be easy to change and dynamic in nature.
+
+
 e. Implementation
 
 f. Interface
 
+The interface of this Application will be created using the Python Plug-in Kivy. 
+
 g. Packaging
 
+The packaging and delivery of this software will be in the form of a mobile phone application, the goal of this application is to be available 
+in IOS and Android. 
+
 h. Legal
+
+Goals of this system should be to maintain a secure and safe environment that succeeds in maintaining user confidentiality. 
 
 iv. System Models
 
