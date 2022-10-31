@@ -58,13 +58,15 @@ Link to Edit: https://lucid.app/lucidchart/1d2e6845-daf3-4e81-92f8-9258cf07f524/
 ### Map Sequence Diagram
 [![](https://i.postimg.cc/YS2xkmTQ/image-1.png)](https://i.postimg.cc/KvZP28Dj/Map-Class-Diagram-drawio.png)
 
-Links to MyChart Sequence Diagram
+### Links to MyChart Sequence Diagram
 
 ![Capture](https://user-images.githubusercontent.com/114168372/196181505-c6e7b2c1-df58-4805-a54c-9c108fdb26ac.PNG)
 
 ### Telemedicine Sequence Diagram
 
 ![Telemed Sequence Diagram (2)](https://user-images.githubusercontent.com/114005617/198493063-97a6821f-e12b-4779-86bc-df7f32329401.jpg)
+
+### Find Provider Sequence Diagram
 
 ![](https://i.postimg.cc/cH6gGkXB/providersearchseqw-drawio.png)
 
