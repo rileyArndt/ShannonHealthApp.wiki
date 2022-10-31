@@ -20,7 +20,7 @@ The Scope of this project is to have and maintain an easy one to one connection 
 **Overview**
 
 
-** ii. Functional Requirements**
+**ii. Functional Requirements**
 
 a. usability
 
