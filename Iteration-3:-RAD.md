@@ -19,7 +19,16 @@ The Scope of this project is to have and maintain an easy one to one connection 
 - Create navigable secondary pages within the app
 - Combine pages into one fluid system
 # 2 Current System
+Multiple base level prototypes set to be diliverables.
 # 3 Proposed System
+Multi-tiered Healthcare Application with multiple sub uses
+- Login
+- Main Page
+- Prescriptions Overview and Accessibility 
+- Locations Page
+- Doctor Interface ie. Provider Search, Telemedicine access.
+- Basic health improvement pages/trackers Such as: Physical Therapy Guide, Dietary Tracker, Health History.
+
 **Overview**
 
 
