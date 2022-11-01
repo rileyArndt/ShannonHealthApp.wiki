@@ -99,6 +99,9 @@ Multi-tiered Healthcare Application with multiple sub uses
 
      FR 7 - The system must show urgent care wait times.
 
+     FR 8 - The system must be able to launch telemedicine
+            visits.
+
 **iii. Non functional Requirements**
 
      a. usability
