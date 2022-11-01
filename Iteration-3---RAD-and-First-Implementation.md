@@ -19,7 +19,7 @@ The Scope of this project is to have and maintain an easy one to one connection 
 - Create navigable secondary pages within the app
 - Combine pages into one fluid system
 # 2 Current System
-Multiple base level prototypes set to be diliverables.
+Multiple base level prototypes set to be deliverables.
 # 3 Proposed System
 Multi-tiered Healthcare Application with multiple sub uses
 - Login
@@ -28,6 +28,8 @@ Multi-tiered Healthcare Application with multiple sub uses
 - Locations Page
 - Doctor Interface ie. Provider Search, Telemedicine access.
 - Basic health improvement pages/trackers Such as: Physical Therapy Guide, Dietary Tracker, Health History.
+**iv. Objectives**
+
 
 **Overview**
 
@@ -59,3 +61,12 @@ Multi-tiered Healthcare Application with multiple sub uses
 
 ## References
 
+## First Implementation -
+The code of each functional screen is developed each in separate folders, once a screen has been properly developed, each screen and its folder will be will be integrated with the "ScreenManager()" class, which has the highest architectural rank, within the "Menu" folder. 
+
+ChatBot (The Help Screen) -
+The ChatBot folder contains three python files. The "chatresponses.py" processes the user input and composes a reply that matches the users'
+request by counting the number of keywords. If there is a request by the user that is only found on the Shannon webpage, there will be two
+cases, the "dataextraction.py" file will extract & format data from the Shannon website then will be used as a reply in the "chatresponses.py"
+file. The second case involves the "chatai.py" file, the UI with the chatbot", if the request the user involves security issues or metadata
+of resources only used on the website, the user will receive a redirection to that page on the website.
