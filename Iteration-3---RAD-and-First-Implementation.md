@@ -22,30 +22,32 @@ The Scope of this project is to have and maintain an easy one to one connection 
 
 **iv. Definitions, acronyms, and abbreviations**
 
-ChatBot -
-The chatbot is an acronym for the help feature,
-which helps the user navigate through the app.
+> > ChatBot -
+> > The chatbot is an acronym for the help feature,
+> > which helps the user navigate through the app.
 
-Latest Perscription Offers -
-Displays all available medicine added to the database
-within the last 2 months.
+> > Latest Perscription Offers -
+> > Displays all available medicine added to the database
+> > within the last 2 months.
 
-Ready For Pickup - 
-Displays the medication that has 
-already been delivered to a pharmacy.
+> > Ready For Pickup - 
+> > Displays the medication that has 
+> > already been delivered to a pharmacy.
 
-Search for Medications -
-Displays all medications that have
-or have not been delivered.
+> > Search for Medications -
+> > Displays all medications that have
+> > or have not been delivered.
 
-Create Account -
-Allows the user to insert their email, have it validated,
-then give the user access to the page.
+> > Create Account -
+> > Allows the user to insert their email, have it validated,
+> > then give the user access to the page.
 
-Login -
-Allows the user to validate their email and password and if
-successful, they gain access to the rest of the application's
-features.
+> > Login -
+> > Allows the user to validate their email and password and if
+> > successful, they gain access to the rest of the application's
+> > features.
+***
+
 
 
 # 2 Current System
