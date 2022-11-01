@@ -91,6 +91,13 @@ Multi-tiered Healthcare Application with multiple sub uses
      FR 4 - The user should be redirected to the actual
             shannon webpage if their request requires
             insecure information.
+     
+     FR 5 - The system must allow the user to access bill payments.
+    
+     FR 6 - The system must allow the user to search
+            for providers.
+
+     FR 7 - The system must show urgent care wait times.
 
 **iii. Non functional Requirements**
 
