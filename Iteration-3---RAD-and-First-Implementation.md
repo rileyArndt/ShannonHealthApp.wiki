@@ -178,6 +178,10 @@ Multi-tiered Healthcare Application with multiple sub uses
 
 **iv. System Models**
 
+### Domain Model
+![](https://i.postimg.cc/zBX60fK5/yes-drawio.png)
+shorturl.at/bILU6
+
 # 4. Glossary
 
 * ChatBot -
