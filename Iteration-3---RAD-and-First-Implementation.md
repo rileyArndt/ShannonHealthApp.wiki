@@ -80,8 +80,10 @@ Multi-tiered Healthcare Application with multiple sub uses
 - Doctor Interface ie. Provider Search, Telemedicine access.
 - Basic health improvement pages/trackers Such as: Physical Therapy Guide, Dietary Tracker, Health History.
 
-
 **ii. Functional Requirements**
+
+
+**iii. Non functional Requirements**
 
      a. usability
 
