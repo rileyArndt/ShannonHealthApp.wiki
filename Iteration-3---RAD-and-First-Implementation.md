@@ -48,6 +48,7 @@ Multi-tiered Healthcare Application with multiple sub uses
         Forgot password to a Shannon Account:
         After the user has sent his email address, he should receive
         an email if his account is valid within 10 minutes. 
+
      b. Reliability
         
 
