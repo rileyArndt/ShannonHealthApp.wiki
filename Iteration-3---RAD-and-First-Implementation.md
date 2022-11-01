@@ -47,13 +47,18 @@ Multi-tiered Healthcare Application with multiple sub uses
 
      e. Implementation
 
-     f. Interface The interface of this Application will be created using the Python Plug-in Kivy. 
+     f. Interface 
+        The interface of this Application will be created using the Python Plug-in Kivy. 
 
-     g. Packaging The packaging and delivery of this software will be in the form of a 
+     g. Packaging 
+        The packaging and delivery of this software will be in the form of a 
         mobile phone application, the goal of this application is to be available in IOS and Android. 
 
-     h. Legal Goals of this system should be to maintain a secure and safe environment that succeeds 
-        in maintaining user confidentiality. 
+     h. Legal 
+        The Goals of this system should be to maintain a secure and safe environment that succeeds 
+        in maintaining user confidentiality. Involving legality, our goal is to only use modules that 
+        have "non-reciprocal" license or open source licensing (e.g. BSD License) and 
+        if possible try to maintain use of our own code, graphics, etc.
 
 **iv. System Models**
 
