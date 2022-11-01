@@ -58,8 +58,13 @@ checks if the user's email is valid.
 “IOS Prequisites¶.” _Kivy_, https://kivy.org/doc/stable/guide/packaging-ios-prerequisites.html
 
 **vi. Overview**
-The application will be able to allow users to navigate
-through different screens to 
+
+The application will enable the user to navigate
+through different screens based on the user's requirement
+needs. If the application doesn't provide a request that
+satisfies the user, they will be redirected to the website
+or have data extracted from the website to satisfy their
+business needs. 
 
 # 2 Current System
 Multiple base level prototypes set to be deliverables.
