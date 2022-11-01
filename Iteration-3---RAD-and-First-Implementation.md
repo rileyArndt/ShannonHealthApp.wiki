@@ -78,7 +78,9 @@ Multi-tiered Healthcare Application with multiple sub uses
 
      e. Implementation
         - Must run on all Android devices with minimum version of Android 2.2.
-        - 
+        - Must run on IOS devices supporting iOS 16
+        - Must run on Windows platforms supporting versions 10 and above.
+
      f. Interface 
 
         The interface of this Application will be created using the Python Plug-in Kivy.
