@@ -48,11 +48,16 @@ Multi-tiered Healthcare Application with multiple sub uses
      e. Implementation
 
      f. Interface 
-        The interface of this Application will be created using the Python Plug-in Kivy. 
+        The interface of this Application will be created using the Python Plug-in Kivy.
+        Kivy is an open source development framework which allows programmers to implement
+        a graphical interface for Android, IOS, and desktop applications.
 
      g. Packaging 
         The packaging and delivery of this software will be in the form of a 
         mobile phone application, the goal of this application is to be available in IOS and Android. 
+        In order to test and export the deliverables of this application, we will be using
+        Google Collaborate, which will allow us to test our application for bugs and create
+        an .apk(Android) or .ipa file(IOS).
 
      h. Legal 
         The Goals of this system should be to maintain a secure and safe environment that succeeds 
