@@ -18,6 +18,17 @@ The Scope of this project is to have and maintain an easy one to one connection 
 - Create easy navigation
 - Create navigable secondary pages within the app
 - Combine pages into one fluid system
+
+
+**iv. Definitions, acronyms, and abbreviations**
+ChatBot -
+The chatbot is an acronym for the help feature,
+which helps the user navigate through the app.
+
+Latest Perscription Offers -
+Displays all available medicine added to the database
+within the last 2 months.
+
 # 2 Current System
 Multiple base level prototypes set to be deliverables.
 # 3 Proposed System
@@ -28,15 +39,7 @@ Multi-tiered Healthcare Application with multiple sub uses
 - Locations Page
 - Doctor Interface ie. Provider Search, Telemedicine access.
 - Basic health improvement pages/trackers Such as: Physical Therapy Guide, Dietary Tracker, Health History.
-**iv. Definitions, acronyms, and abbreviations**
 
-ChatBot -
-The chatbot is an acronym for the help feature,
-which helps the user navigate through the app.
-
-Latest Perscription Offers -
-Displays all available medicine added to the database
-within the last 2 months.
 
 **Overview**
 
