@@ -42,8 +42,8 @@ Multi-tiered Healthcare Application with multiple sub uses
 
      c. Performance
         Startup Time: 40.000 ms
-        Screen Load Time: 20.000 ms
-        Size Limit(ZIP): 1.5 MB        
+        Event Response Time: 20.000 ms
+        Size Limit(ZIP): 1.5 MB      
 
      d. Supportability 
         The goal of this application is to be easily understandable, and easily maintained. 
