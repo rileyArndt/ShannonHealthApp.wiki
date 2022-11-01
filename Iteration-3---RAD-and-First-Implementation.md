@@ -50,7 +50,11 @@ Multi-tiered Healthcare Application with multiple sub uses
         an email if his account is valid within 10 minutes. 
 
      b. Reliability
-        
+        The user must be able to login without failure 
+        90 percent of each submission.
+
+        The Menu Page must redirect to a given page
+        without failure 90 percent of each request.
 
      c. Performance
         Startup Time: 40.000 ms
