@@ -70,7 +70,7 @@ business needs.
 Multiple base level prototypes set to be deliverables.
 # 3 Proposed System
 
-**vi. Overview**
+**i. Overview**
 
 Multi-tiered Healthcare Application with multiple sub uses
 - Login
@@ -79,9 +79,6 @@ Multi-tiered Healthcare Application with multiple sub uses
 - Locations Page
 - Doctor Interface ie. Provider Search, Telemedicine access.
 - Basic health improvement pages/trackers Such as: Physical Therapy Guide, Dietary Tracker, Health History.
-
-
-**Overview**
 
 
 **ii. Functional Requirements**
