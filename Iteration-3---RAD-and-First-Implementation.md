@@ -51,7 +51,14 @@ features.
 Allows the user to send their email to the database and
 checks if the user's email is valid.
 
+**v. References**
+“Kivy on Android¶.” _Kivy_, https://kivy.org/doc/stable/guide/packaging-android.html
 
+“IOS Prequisites¶.” _Kivy_, https://kivy.org/doc/stable/guide/packaging-ios-prerequisites.html
+
+**vi. Overview**
+The application will be able to allow users to navigate
+through different screens to 
 
 # 2 Current System
 Multiple base level prototypes set to be deliverables.
