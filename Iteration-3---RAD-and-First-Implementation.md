@@ -30,6 +30,10 @@ Latest Perscription Offers -
 Displays all available medicine added to the database
 within the last 2 months.
 
+Ready For Pickup - 
+Displays the medication that has 
+already been delivered to a pharmacy.
+
 # 2 Current System
 Multiple base level prototypes set to be deliverables.
 # 3 Proposed System
