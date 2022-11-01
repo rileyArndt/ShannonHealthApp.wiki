@@ -67,7 +67,13 @@ or have data extracted from the website to satisfy their
 business needs. 
 
 # 2 Current System
-Multiple base level prototypes set to be deliverables.
+Our system is supposed to replace the existing "Shannon On Demand" application. 
+The problem with the "Shannon on Demand" application is that the current system
+is unable to locate the nearest locations to their facilities, the inability for
+utilize a chatbot, search providers, and urgent care wait times. The new system
+that is being developed utilizes these missing functions as well as giving
+direct links to MyChart and launching telemedicene visits.
+
 # 3 Proposed System
 
 **i. Overview**
