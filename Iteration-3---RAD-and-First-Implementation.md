@@ -37,8 +37,19 @@ Multi-tiered Healthcare Application with multiple sub uses
 **ii. Functional Requirements**
 
      a. usability
+        Login with a Shannon Account: 
+        After their first successful login, the client
+        should be able to access the Menu within 2 minutes.
+        
+        Creating a Shannon Account:
+        When sending a email confirmation to check if the new user is authentic,
+        the email should be received by the user within 10 minutes.
 
+        Forgot password to a Shannon Account:
+        After the user has sent his email address, he should receive
+        an email if his account is valid within 10 minutes. 
      b. Reliability
+        
 
      c. Performance
         Startup Time: 40.000 ms
