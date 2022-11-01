@@ -59,7 +59,7 @@ Multi-tiered Healthcare Application with multiple sub uses
         without failure 90 percent of each request.
 
         When a user is interrupted due to a failed request, the user should
-        be able to exit the program or given a description that the request
+        be able to exit the program or given a description that their request
         was unable to be found.
 
      c. Performance
