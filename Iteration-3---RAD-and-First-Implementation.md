@@ -28,8 +28,15 @@ Multi-tiered Healthcare Application with multiple sub uses
 - Locations Page
 - Doctor Interface ie. Provider Search, Telemedicine access.
 - Basic health improvement pages/trackers Such as: Physical Therapy Guide, Dietary Tracker, Health History.
-**iv. Objectives**
+**iv. Definitions, acronyms, and abbreviations**
 
+ChatBot -
+The chatbot is an acronym for the help feature,
+which helps the user navigate through the app.
+
+Latest Perscription Offers -
+Displays all available medicine added to the database
+within the last 2 months.
 
 **Overview**
 
@@ -118,7 +125,7 @@ needed for the UI, database connections, data extractions, etc. The "str_builder
 
 https://github.com/rileyArndt/ShannonHealthApp/tree/main/Menu
 
-#### ChatBot (The Help Screen) -
+#### ChatBot -
 The ChatBot folder contains three python files. The "chatresponses.py" processes the user input and composes a reply that matches the users'
 request by counting the number of keywords. If there is a request by the user that is only found on the Shannon webpage, there will be two
 cases, the "dataextraction.py" file will extract & format data from the Shannon website then will be used as a reply in the "chatresponses.py"
