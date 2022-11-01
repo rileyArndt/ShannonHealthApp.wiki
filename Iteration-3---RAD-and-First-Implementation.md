@@ -178,7 +178,7 @@ Multi-tiered Healthcare Application with multiple sub uses
 
 **iv. System Models**
 
-### Domain Model
+### Object Model
 ![](https://i.postimg.cc/zBX60fK5/yes-drawio.png)
 shorturl.at/bILU6
 
