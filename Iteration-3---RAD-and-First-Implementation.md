@@ -68,6 +68,7 @@ The code of each functional screen is developed each in separate folders, once a
 The Menu folder contains three files. The "main.py" holds the **main connector to "ScreenManager()"** in order to navigate through
 different screens once every screen has been integrated. The "mods.py" file, involves reuse at an object level by using the modules
 needed for the UI, database connections, data extractions, etc. The "str_builder.py" holds much of the user interface of each screen.
+https://github.com/rileyArndt/ShannonHealthApp/tree/main/Menu
 
 #### ChatBot (The Help Screen) -
 The ChatBot folder contains three python files. The "chatresponses.py" processes the user input and composes a reply that matches the users'
@@ -75,9 +76,11 @@ request by counting the number of keywords. If there is a request by the user th
 cases, the "dataextraction.py" file will extract & format data from the Shannon website then will be used as a reply in the "chatresponses.py"
 file. The second case involves the "chatai.py" file, the UI with the chatbot", if the request the user involves security issues or metadata
 of resources only used on the website, the user will receive a redirection to that page on the website.
+https://github.com/rileyArndt/ShannonHealthApp/tree/main/Menu/Chatbot
 
 #### Perscription -
 The Perscription folder contains two files, The "__init__.py" and "perscreen.py". The "__init__.py" file allows the Perscription folder to be 
 a required subsystem of the Menu folder, allowing the Menu folder to utilize all functionality of the current folder. The "perscreen.py" file
 holds the UI for the "Ready For Pickup" screen, which connects to a mockup database for the recent deliveries of the medications requested, and
 a "Search for Medications" screen, which connects to a mockup database to list all the available medications, delivered or undelivered.
+https://github.com/rileyArndt/ShannonHealthApp/tree/main/Menu/Perscription
