@@ -78,7 +78,7 @@ Multi-tiered Healthcare Application with multiple sub uses
 ## First Implementation -
 The code of each functional screen is developed each in separate folders, once a screen has been properly developed, each screen and its folder will be will be integrated with the "ScreenManager()" class, which has the highest architectural rank, within the "Menu" folder. 
 
-### Menu -
+#### Menu -
 The Menu folder contains three files. The "main.py" holds the **main connector to "ScreenManager()"** in order to navigate through
 different screens once every screen has been integrated. The "mods.py" file, involves reuse at an object level by using the modules
 needed for the UI, database connections, data extractions, etc. The "str_builder.py" holds much of the user interface of each screen.
