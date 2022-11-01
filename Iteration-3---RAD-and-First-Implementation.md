@@ -42,8 +42,12 @@ Multi-tiered Healthcare Application with multiple sub uses
 
      c. Performance
 
-     d. Supportability The goal of this application is to be easily understandable, and easily maintained. 
-        The app should be easy to change and dynamic in nature.
+     d. Supportability 
+        The goal of this application is to be easily understandable, and easily maintained. 
+        The app should be easy to change and dynamic in nature. The application will be able
+        to be supported on Android with an SDK 24 or higher / API 26 or higher / NDK 17c. For
+        IOS environments, the hardware will need to support macOS 11.6 or higher and Xcode
+        12.2.1 or above.
 
      e. Implementation
 
@@ -53,14 +57,14 @@ Multi-tiered Healthcare Application with multiple sub uses
         a graphical interface for Android, IOS, and desktop applications.
 
      g. Packaging 
-        The packaging and delivery of this software will be in the form of a 
+        The packaging and delivery of this software needs to be in the form of a 
         mobile phone application, the goal of this application is to be available in IOS and Android. 
         In order to test and export the deliverables of this application, we will be using
         Google Collaborate, which will allow us to test our application for bugs and create
         an .apk(Android) or .ipa file(IOS).
 
      h. Legal 
-        The Goals of this system should be to maintain a secure and safe environment that succeeds 
+        The legal requirements of this system should be to maintain a secure and safe environment that succeeds 
         in maintaining user confidentiality. Involving legality, our goal is to only use modules that 
         have "non-reciprocal" license or open source licensing (e.g. BSD License) and 
         if possible try to maintain use of our own code, graphics, etc.
