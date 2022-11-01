@@ -153,9 +153,8 @@ Multi-tiered Healthcare Application with multiple sub uses
 
 **iv. System Models**
 
-# 4 Glossary
+# 4. Glossary
 
-## References
 
 ## First Implementation -
 The code of each functional screen is developed each in separate folders, once a screen has been properly developed, each screen and its folder will be will be integrated with the "ScreenManager()" class, which has the highest architectural rank, within the "Menu" folder. 
