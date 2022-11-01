@@ -64,9 +64,15 @@ Multi-tiered Healthcare Application with multiple sub uses
 ## First Implementation -
 The code of each functional screen is developed each in separate folders, once a screen has been properly developed, each screen and its folder will be will be integrated with the "ScreenManager()" class, which has the highest architectural rank, within the "Menu" folder. 
 
-# ChatBot (The Help Screen) -
+### ChatBot (The Help Screen) -
 The ChatBot folder contains three python files. The "chatresponses.py" processes the user input and composes a reply that matches the users'
 request by counting the number of keywords. If there is a request by the user that is only found on the Shannon webpage, there will be two
 cases, the "dataextraction.py" file will extract & format data from the Shannon website then will be used as a reply in the "chatresponses.py"
 file. The second case involves the "chatai.py" file, the UI with the chatbot", if the request the user involves security issues or metadata
 of resources only used on the website, the user will receive a redirection to that page on the website.
+
+### Perscription -
+The Perscription folder contains two files, The "__init__.py" and "perscreen.py". The "__init__.py" file allows the Perscription folder to be 
+a required subsystem of the Menu folder, allowing the Menu folder to utilize all functionality of the current folder. The "perscreen.py" file
+holds the UI for the "Ready For Pickup" screen, which connects to a mockup database for the recent deliveries of the medications requested, and
+a "Search for Medications" screen, which connects to a mockup database to list all the available medications, delivered or undelivered.
