@@ -37,6 +37,7 @@ Multi-tiered Healthcare Application with multiple sub uses
 **ii. Functional Requirements**
 
      a. usability
+
         Login with a Shannon Account: 
         After their first successful login, the client
         should be able to access the Menu within 2 minutes.
@@ -50,6 +51,7 @@ Multi-tiered Healthcare Application with multiple sub uses
         an email if his account is valid within 10 minutes. 
 
      b. Reliability
+
         The user must be able to login without failure 
         90 percent of each submission.
 
@@ -57,11 +59,13 @@ Multi-tiered Healthcare Application with multiple sub uses
         without failure 90 percent of each request.
 
      c. Performance
+
         Startup Time: 40.000 ms
         Event Response Time: 20.000 ms
         Size Limit: 1.5 MB      
 
      d. Supportability 
+
         The goal of this application is to be easily understandable, and easily maintained. 
         The app should be easy to change and dynamic in nature. The application will be able
         to be supported on Android with an SDK 24 or higher / API 26 or higher / NDK 17c. For
@@ -71,11 +75,13 @@ Multi-tiered Healthcare Application with multiple sub uses
      e. Implementation
 
      f. Interface 
+
         The interface of this Application will be created using the Python Plug-in Kivy.
         Kivy is an open source development framework which allows programmers to implement
         a graphical interface for Android, IOS, and desktop applications.
 
      g. Packaging 
+
         The packaging and delivery of this software needs to be in the form of a 
         mobile phone application, the goal of this application is to be available in IOS and Android. 
         In order to test and export the deliverables of this application, our application must be packaged
@@ -83,6 +89,7 @@ Multi-tiered Healthcare Application with multiple sub uses
         an .apk(Android) or .ipa file(IOS) for the user to install on their device.
 
      h. Legal 
+
         The legal requirements of this system should be to maintain a secure and safe environment that succeeds 
         in maintaining user confidentiality. Involving legality, our goal is to only use modules that 
         have a "non-reciprocal" license or open source licensing (e.g. BSD License) and 
