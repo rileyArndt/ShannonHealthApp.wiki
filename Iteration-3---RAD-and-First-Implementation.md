@@ -21,6 +21,7 @@ The Scope of this project is to have and maintain an easy one to one connection 
 
 
 **iv. Definitions, acronyms, and abbreviations**
+
 ChatBot -
 The chatbot is an acronym for the help feature,
 which helps the user navigate through the app.
