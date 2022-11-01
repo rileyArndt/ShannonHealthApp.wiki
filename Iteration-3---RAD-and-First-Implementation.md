@@ -62,9 +62,9 @@ Multi-tiered Healthcare Application with multiple sub uses
      g. Packaging 
         The packaging and delivery of this software needs to be in the form of a 
         mobile phone application, the goal of this application is to be available in IOS and Android. 
-        In order to test and export the deliverables of this application, we will be using
-        Google Collaborate, which will allow us to test our application for bugs and create
-        an .apk(Android) or .ipa file(IOS).
+        In order to test and export the deliverables of this application, our application must be packaged
+        using Google Collaborate, similar to Jupyter, will allow us to test our application and create
+        an .apk(Android) or .ipa file(IOS) for the user to install on their device.
 
      h. Legal 
         The legal requirements of this system should be to maintain a secure and safe environment that succeeds 
