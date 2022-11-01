@@ -38,6 +38,16 @@ Search for Medications -
 Displays all medications that have
 or have not been delivered.
 
+Create Account -
+Allows the user to insert their email, have it validated,
+then give the user access to the page.
+
+Login -
+Allows the user to validate their email and password and if
+successful, they gain access to the rest of the application's
+features.
+
+
 # 2 Current System
 Multiple base level prototypes set to be deliverables.
 # 3 Proposed System
