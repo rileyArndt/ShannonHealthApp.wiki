@@ -1,4 +1,4 @@
-# 1 Introduction
+# 1. Introduction
 Hello and Welcome the Shannon Health app your navigational guide to an enhanced Shannon Experience. 
 
 **i. Purpose of System**
@@ -66,7 +66,7 @@ satisfies the user, they will be redirected to the website
 or have data extracted from the website to satisfy their
 business needs. 
 
-# 2 Current System
+# 2. Current System
 Our system is supposed to replace the existing "Shannon On Demand" application. 
 The problem with the "Shannon on Demand" application is that the current system
 is unable to locate the nearest locations to their facilities, the inability for
@@ -74,7 +74,7 @@ utilize a chatbot, search providers, and urgent care wait times. The new system
 that is being developed utilizes these missing functions as well as giving
 direct links to MyChart and launching telemedicene visits.
 
-# 3 Proposed System
+# 3. Proposed System
 
 **i. Overview**
 
