@@ -55,8 +55,12 @@ Multi-tiered Healthcare Application with multiple sub uses
         The user must be able to login without failure 
         90 percent of each submission.
 
-        The Menu Page must redirect to a given page
+        The menu page must redirect to a given page
         without failure 90 percent of each request.
+
+        The user may be redirected
+        to shannon website at most 50 percent of 
+        each request.
 
      c. Performance
 
