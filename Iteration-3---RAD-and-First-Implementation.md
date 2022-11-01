@@ -81,9 +81,13 @@ Multi-tiered Healthcare Application with multiple sub uses
 - Basic health improvement pages/trackers Such as: Physical Therapy Guide, Dietary Tracker, Health History.
 
 **ii. Functional Requirements**
+
      FR 1 - The user should be able to login to their account.
+
      FR 2 - The system should utilize a chat bot.
+
      FR 3 - The system should utilize a mockup database.
+
      FR 4 - The user should be redirected to the actual
             shannon webpage if their request requires
             insecure information.
