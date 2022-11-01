@@ -52,6 +52,7 @@ Allows the user to send their email to the database and
 checks if the user's email is valid.
 
 **v. References**
+
 “Kivy on Android¶.” _Kivy_, https://kivy.org/doc/stable/guide/packaging-android.html
 
 “IOS Prequisites¶.” _Kivy_, https://kivy.org/doc/stable/guide/packaging-ios-prerequisites.html
