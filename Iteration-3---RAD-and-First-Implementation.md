@@ -65,8 +65,8 @@ Multi-tiered Healthcare Application with multiple sub uses
 
      h. Legal 
         The legal requirements of this system should be to maintain a secure and safe environment that succeeds 
-        in maintaining user confidentiality. Involving legality, our goal is to only use modules that 
-        have "non-reciprocal" license or open source licensing (e.g. BSD License) and 
+        in maintaining user confidentiality. Involving legality, our goal is to **only use modules** that 
+        have** "non-reciprocal" license or open source licensing** (e.g. BSD License) and 
         if possible try to maintain use of our own code, graphics, etc.
 
 **iv. System Models**
