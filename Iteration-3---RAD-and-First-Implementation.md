@@ -64,7 +64,7 @@ Multi-tiered Healthcare Application with multiple sub uses
 ## First Implementation -
 The code of each functional screen is developed each in separate folders, once a screen has been properly developed, each screen and its folder will be will be integrated with the "ScreenManager()" class, which has the highest architectural rank, within the "Menu" folder. 
 
-ChatBot (The Help Screen) -
+# ChatBot (The Help Screen) -
 The ChatBot folder contains three python files. The "chatresponses.py" processes the user input and composes a reply that matches the users'
 request by counting the number of keywords. If there is a request by the user that is only found on the Shannon webpage, there will be two
 cases, the "dataextraction.py" file will extract & format data from the Shannon website then will be used as a reply in the "chatresponses.py"
