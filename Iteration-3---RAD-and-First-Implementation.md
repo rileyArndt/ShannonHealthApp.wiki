@@ -58,8 +58,9 @@ Multi-tiered Healthcare Application with multiple sub uses
         The menu page must redirect to a given page
         without failure 90 percent of each request.
 
-        The user must be able to find available
-        search providers 70 percent of each request.
+        When a user is interrupted due to a failed request, the user should
+        be able to exit the program or given a description that the request
+        was unable to be found.
 
      c. Performance
 
@@ -76,7 +77,8 @@ Multi-tiered Healthcare Application with multiple sub uses
         12.2.1 or above.
 
      e. Implementation
-
+        - Must run on all Android devices with minimum version of Android 2.2.
+        - 
      f. Interface 
 
         The interface of this Application will be created using the Python Plug-in Kivy.
