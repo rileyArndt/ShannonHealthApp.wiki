@@ -180,6 +180,34 @@ Multi-tiered Healthcare Application with multiple sub uses
 
 # 4. Glossary
 
+* ChatBot -
+The chatbot is an acronym for the help feature,
+which helps the user navigate through the app.
+
+* Latest Perscription Offers -
+Displays all available medicine added to the database
+within the last 2 months.
+
+* Ready For Pickup - 
+Displays the medication that has 
+already been delivered to a pharmacy.
+
+* Search for Medications -
+Displays all medications that have
+or have not been delivered.
+
+* Create Account -
+Allows the user to insert their email, have it validated,
+then give the user access to the page.
+
+* Login -
+Allows the user to validate their email and password and if
+successful, they gain access to the rest of the application's
+features.
+
+* Forgot Account -
+Allows the user to send their email to the database and
+checks if the user's email is valid.
 
 ## First Implementation -
 The code of each functional screen is developed each in separate folders, once a screen has been properly developed, each screen and its folder will be will be integrated with the "ScreenManager()" class, which has the highest architectural rank, within the "Menu" folder. 
