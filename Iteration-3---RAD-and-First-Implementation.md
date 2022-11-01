@@ -34,6 +34,10 @@ Ready For Pickup -
 Displays the medication that has 
 already been delivered to a pharmacy.
 
+Search for Medications -
+Displays all medications that have
+or have not been delivered.
+
 # 2 Current System
 Multiple base level prototypes set to be deliverables.
 # 3 Proposed System
