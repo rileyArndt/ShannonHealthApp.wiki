@@ -26,28 +26,28 @@ The Scope of this project is to have and maintain an easy one to one connection 
 The chatbot is an acronym for the help feature,
 which helps the user navigate through the app.
 
-Latest Perscription Offers -
+* Latest Perscription Offers -
 Displays all available medicine added to the database
 within the last 2 months.
 
-Ready For Pickup - 
+* Ready For Pickup - 
 Displays the medication that has 
 already been delivered to a pharmacy.
 
-Search for Medications -
+* Search for Medications -
 Displays all medications that have
 or have not been delivered.
 
-Create Account -
+* Create Account -
 Allows the user to insert their email, have it validated,
 then give the user access to the page.
 
-Login -
+* Login -
 Allows the user to validate their email and password and if
 successful, they gain access to the rest of the application's
 features.
 
-Forgot Account -
+* Forgot Account -
 Allows the user to send their email to the database and
 checks if the user's email is valid.
 
