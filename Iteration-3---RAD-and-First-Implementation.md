@@ -178,11 +178,11 @@ Multi-tiered Healthcare Application with multiple sub uses
 
 **iv. System Models**
 
-### Object Model
+### c. Object Model
 ![](https://i.postimg.cc/zBX60fK5/yes-drawio.png)
 shorturl.at/bILU6
 
-### User Interface Model
+### e. User interface—navigational paths and screen mock-ups
 ![](https://i.postimg.cc/SRH0675v/userflow-drawio-2.png)
 
 # 4. Glossary
