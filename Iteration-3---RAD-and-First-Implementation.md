@@ -183,8 +183,7 @@ Multi-tiered Healthcare Application with multiple sub uses
 shorturl.at/bILU6
 
 ### User Interface Model
-![](https://i.postimg.cc/VN9YzTTL/userflow-drawio-1.png)
-
+![](https://i.postimg.cc/SRH0675v/userflow-drawio-2.png)
 
 # 4. Glossary
 
