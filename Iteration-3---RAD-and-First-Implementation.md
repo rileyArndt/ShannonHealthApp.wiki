@@ -182,6 +182,10 @@ Multi-tiered Healthcare Application with multiple sub uses
 ![](https://i.postimg.cc/zBX60fK5/yes-drawio.png)
 shorturl.at/bILU6
 
+### User Interface Model
+![](https://i.postimg.cc/W1pFf7JF/userflow-drawio.png)
+
+
 # 4. Glossary
 
 * ChatBot -
