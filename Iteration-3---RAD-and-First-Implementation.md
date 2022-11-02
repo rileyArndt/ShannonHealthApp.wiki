@@ -207,6 +207,21 @@ or have not been delivered.
 Allows the user to insert their email, have it validated,
 then give the user access to the page.
 
+* Search For Providers -
+Allows the user to check the map application for 
+companies that have available providers.
+
+* Patient Info -
+Shows information about the patient.
+
+* Immediate Health History -
+Shows information regarding their
+previous health relations with Shannon.
+
+* Health Progress -
+Shows the progress of a patient's health
+on a timeline.
+
 * Login -
 Allows the user to validate their email and password and if
 successful, they gain access to the rest of the application's
