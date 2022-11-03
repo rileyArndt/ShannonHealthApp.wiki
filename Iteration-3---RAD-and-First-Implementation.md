@@ -26,7 +26,7 @@ The Scope of this project is to have and maintain an easy one to one connection 
 The chatbot is an acronym for the help feature,
 which helps the user navigate through the app.
 
-* Latest Perscription Offers -
+* Latest Prescription Offers -
 Displays all available medicine added to the database
 within the last 2 months.
 
@@ -191,7 +191,7 @@ shorturl.at/bILU6
 The chatbot is an acronym for the help feature,
 which helps the user navigate through the app.
 
-* Latest Perscription Offers -
+* Latest Prescription Offers -
 Displays all available medicine added to the database
 within the last 2 months.
 
@@ -250,8 +250,8 @@ of resources only used on the website, the user will receive a redirection to th
 
 https://github.com/rileyArndt/ShannonHealthApp/tree/main/Menu/Chatbot
 
-#### Perscription -
-The Perscription folder contains two files, The "__init__.py" and "perscreen.py". The "__init__.py" file allows the Perscription folder to be 
+#### Prescription -
+The Prescription folder contains two files, The "__init__.py" and "perscreen.py". The "__init__.py" file allows the Prescription folder to be 
 a required subsystem of the Menu folder, allowing the Menu folder to utilize all functionality of the current folder. The "perscreen.py" file
 holds the UI for the "Ready For Pickup" screen, which connects to a mockup database for the recent deliveries of the medications requested, and
 a "Search for Medications" screen, which connects to a mockup database to list all the available medications, delivered or undelivered.
