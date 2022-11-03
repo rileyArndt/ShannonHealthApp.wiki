@@ -257,3 +257,6 @@ holds the UI for the "Ready For Pickup" screen, which connects to a mockup datab
 a "Search for Medications" screen, which connects to a mockup database to list all the available medications, delivered or undelivered.
 
 https://github.com/rileyArndt/ShannonHealthApp/tree/main/Menu/Perscription
+
+#### Login -
+The login contains one .py and one .kv file. Where the KV file handles the UI of the application and the .py file handles the function of the entities on the screen. The .py file has the ability to connect to a database to log information needed for future logins. It also stores audit data on the user in a separate table. It can also send a code to the users email if they forget their password. This is to vertify that the person requesting the new password is the owner of the account.
