@@ -178,6 +178,10 @@ Multi-tiered Healthcare Application with multiple sub uses
 
 **iv. System Models**
 
+### a. UML Case Diagram
+![Untitled Diagram](https://user-images.githubusercontent.com/114005617/200078076-c4636844-4e27-4e28-a9d6-0af2536bca2f.jpg)
+https://app.diagrams.net/#G13Jlt0m8K9XZpRSMLROuds9TxAOhImMYJ
+
 ### b. Dynamic Model
 ![StateDiagram drawio](https://user-images.githubusercontent.com/114004962/200001318-1835f7df-a7bd-48f6-acdf-0db27ff2150d.png)
 https://app.diagrams.net/#G15hcNMMFmxmiKrxNbo3eoNkSLVPB2kDRa
