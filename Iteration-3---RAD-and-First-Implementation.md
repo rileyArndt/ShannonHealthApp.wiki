@@ -178,6 +178,10 @@ Multi-tiered Healthcare Application with multiple sub uses
 
 **iv. System Models**
 
+### b. Dynamic Model
+![StateDiagram drawio](https://user-images.githubusercontent.com/114004962/200001318-1835f7df-a7bd-48f6-acdf-0db27ff2150d.png)
+https://app.diagrams.net/#G15hcNMMFmxmiKrxNbo3eoNkSLVPB2kDRa
+
 ### c. Object Model
 ![](https://i.postimg.cc/zBX60fK5/yes-drawio.png)
 shorturl.at/bILU6
