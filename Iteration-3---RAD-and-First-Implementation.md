@@ -177,16 +177,18 @@ Multi-tiered Healthcare Application with multiple sub uses
         if possible try to maintain use of our own code, graphics, etc.
 
 **iv. System Models**
+### a. Scenarios
+![](https://i.postimg.cc/GtCgjY4y/scen-drawio.png)
 
-### a. UML Case Diagram
+### b. UML Case Diagram
 ![Untitled Diagram](https://user-images.githubusercontent.com/114005617/200078076-c4636844-4e27-4e28-a9d6-0af2536bca2f.jpg)
 https://app.diagrams.net/#G13Jlt0m8K9XZpRSMLROuds9TxAOhImMYJ
 
-### b. Dynamic Model
+### c. Dynamic Model
 ![StateDiagram drawio](https://user-images.githubusercontent.com/114004962/200001318-1835f7df-a7bd-48f6-acdf-0db27ff2150d.png)
 https://app.diagrams.net/#G15hcNMMFmxmiKrxNbo3eoNkSLVPB2kDRa
 
-### c. Object Model
+### d. Object Model
 ![](https://i.postimg.cc/zBX60fK5/yes-drawio.png)
 shorturl.at/bILU6
 
