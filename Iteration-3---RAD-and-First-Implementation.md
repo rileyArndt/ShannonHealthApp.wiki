@@ -1,5 +1,5 @@
 # 1. Introduction
-Hello and Welcome the Shannon Health app your navigational guide to an enhanced Shannon Experience. 
+Hello and Welcome to the Shannon Health app, your navigational guide to an enhanced Shannon Experience. 
 
 **i. Purpose of System**
 
@@ -250,7 +250,7 @@ needed for the UI, database connections, data extractions, etc. The "str_builder
 https://github.com/rileyArndt/ShannonHealthApp/tree/main/Menu
 
 #### ChatBot -
-The ChatBot folder contains three python files. The "chatresponses.py" processes the user input and composes a reply that matches the users'
+The ChatBot folder contains three python files. The "chatresponses.py" processes the user input and composes a reply that matches the user
 request by counting the number of keywords. If there is a request by the user that is only found on the Shannon webpage, there will be two
 cases, the "dataextraction.py" file will extract & format data from the Shannon website then will be used as a reply in the "chatresponses.py"
 file. The second case involves the "chatai.py" file, the UI with the chatbot", if the request the user involves security issues or metadata
@@ -271,4 +271,4 @@ The login contains one .py and one .kv file. Where the KV file handles the UI of
 
 ### Map -
 The map contains one .py file. The Map file represents a screen that can be used to allow the user to gain access to an open-source map which will
-locate different shannon facilities as well as the providers that are available at each pharmacy. In the future, a database is planned to keep track of each of the facilities as well as all the providers of each facility using MYSQL, instead of inputting each of the facilities in the python file manually. 
+locate different Shannon facilities as well as the providers that are available at each pharmacy. In the future, a database is planned to keep track of each of the facilities as well as all the providers of each facility using MYSQL, instead of inputting each of the facilities in the python file manually. 
