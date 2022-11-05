@@ -271,4 +271,4 @@ The login contains one .py and one .kv file. Where the KV file handles the UI of
 
 ### Map -
 The map contains one .py file. The Map file represents a screen that can be used to allow the user to gain access to an open-source map which will
-locate different shannon facilities as well as the providers that are available at each pharmacy.
+locate different shannon facilities as well as the providers that are available at each pharmacy. In the future, a database is planned to keep track of each of the facilities as well as all the providers of each facility using MYSQL, instead of inputting each of the facilities in the python file manually. 
