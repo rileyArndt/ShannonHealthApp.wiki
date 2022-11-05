@@ -3,18 +3,18 @@ Hello and Welcome to the Shannon Health app, your navigational guide to an enhan
 
 **i. Purpose of System**
 
-The Purpose of the Shannon Health app is to provide the user with an accessible easy to use interface; 
+The Purpose of the Shannon Health app is to provide the user with an accessible easy way to use the interface; 
 that allows them to manage their Health and time with Shannon Medical. 
 
 **ii. Scope**
-The Scope of this project is to have and maintain an easy one to one connection with the patient and their Care Provider
+The Scope of this project is to have and maintain an easy one-to-one connection with the patient and their Care Provider
 - User Health tracking
 - Easy interface with user provider
 - Map to Shannon Locations 
 - Communication between patient and Doctor
 
 **iii. Objectives**
-- Create User Interface
+- Create a User Interface
 - Create easy navigation
 - Create navigable secondary pages within the app
 - Combine pages into one fluid system
@@ -38,7 +38,7 @@ already been delivered to a pharmacy.
 Displays all medications that have
 or have not been delivered.
 
-* Create Account -
+* Create an Account -
 Allows the user to insert their email, have it validated,
 then give the user access to the page.
 
@@ -72,30 +72,30 @@ The problem with the "Shannon on Demand" application is that the current system
 is unable to locate the nearest locations to their facilities, the inability for
 utilize a chatbot, search providers, and urgent care wait times. The new system
 that is being developed utilizes these missing functions as well as giving
-direct links to MyChart and launching telemedicene visits.
+direct links to MyChart and launching telemedicine visits.
 
 # 3. Proposed System
 
 **i. Overview**
 
-Multi-tiered Healthcare Application with multiple sub uses
+Multi-tiered Healthcare Application with multiple sub-uses
 - Login
 - Main Page
 - Prescriptions Overview and Accessibility 
 - Locations Page
 - Doctor Interface ie. Provider Search, Telemedicine access.
-- Basic health improvement pages/trackers Such as: Physical Therapy Guide, Dietary Tracker, Health History.
+- Basic health improvement pages/trackers Such as Physical Therapy Guide, Dietary Tracker, and Health History.
 
 **ii. Functional Requirements**
 
-     FR 1 - The user should be able to login to their account.
+     FR 1 - The user should be able to log in to their account.
 
-     FR 2 - The system should utilize a chat bot.
+     FR 2 - The system should utilize a chatbot.
 
      FR 3 - The system should utilize a mockup database.
 
      FR 4 - The user should be redirected to the actual
-            shannon webpage if their request requires
+            Shannon webpage if their request requires
             insecure information.
      
      FR 5 - The system must allow the user to access bill payments.
@@ -117,7 +117,7 @@ Multi-tiered Healthcare Application with multiple sub uses
         should be able to access the Menu within 2 minutes.
         
         Creating a Shannon Account:
-        When sending a email confirmation to check if the new user is authentic,
+        When sending an email confirmation to check if the new user is authentic,
         the email should be received by the user within 10 minutes.
 
         Forgot password to a Shannon Account:
@@ -126,7 +126,7 @@ Multi-tiered Healthcare Application with multiple sub uses
 
      b. Reliability
 
-        The user must be able to login without failure 
+        The user must be able to log in without failure 
         90 percent of each submission.
 
         The menu page must redirect to a given page
@@ -144,21 +144,21 @@ Multi-tiered Healthcare Application with multiple sub uses
 
      d. Supportability 
 
-        The goal of this application is to be easily understandable, and easily maintained. 
+        The goal of this application is to be easily understandable and easily maintained. 
         The app should be easy to change and dynamic in nature. The application will be able
         to be supported on Android with an SDK 24 or higher / API 26 or higher / NDK 17c. For
         IOS environments, the hardware will need to support macOS 11.6 or higher and Xcode
         12.2.1 or above.
 
      e. Implementation
-        - Must run on all Android devices with minimum version of Android 2.2.
+        - Must run on all Android devices with a minimum version of Android 2.2.
         - Must run on IOS devices supporting iOS 16
         - Must run on Windows platforms supporting versions 10 and above.
 
      f. Interface 
 
         The interface of this Application will be created using the Python Plug-in Kivy.
-        Kivy is an open source development framework which allows programmers to implement
+        Kivy is an open-source development framework that allows programmers to implement
         a graphical interface for Android, IOS, and desktop applications.
 
      g. Packaging 
@@ -167,14 +167,14 @@ Multi-tiered Healthcare Application with multiple sub uses
         mobile phone application, the goal of this application is to be available in IOS and Android. 
         In order to test and export the deliverables of this application, our application must be packaged
         using Google Collaborate, similar to Jupyter, will allow us to test our application and create
-        an .apk(Android) or .ipa file(IOS) for the user to install on their device.
+        a .apk(Android) or .ipa file(IOS) for the user to install on their device.
 
      h. Legal 
 
         The legal requirements of this system should be to maintain a secure and safe environment that succeeds 
         in maintaining user confidentiality. Involving legality, our goal is to only use modules that 
         have a "non-reciprocal" license or open source licensing (e.g. BSD License) and 
-        if possible try to maintain use of our own code, graphics, etc.
+        if possible try to maintain the use of our own code, graphics, etc.
 
 **iv. System Models**
 ### a. Scenarios
@@ -242,7 +242,7 @@ Allows the user to send their email to the database and
 checks if the user's email is valid.
 
 ## First Implementation -
-The code of each functional screen is developed each in separate folders, once a screen has been properly developed, each screen and its folder will be will be integrated with the "ScreenManager()" class, which has the highest architectural rank, within the "Menu" folder. 
+The code of each functional screen is developed in separate folders, once a screen has been properly developed, each screen and its folder will be will be integrated with the "ScreenManager()" class, which has the highest architectural rank, within the "Menu" folder. 
 
 #### Menu -
 The Menu folder contains three files. The "main.py" holds the **main connector to "ScreenManager()"** in order to navigate through
@@ -254,8 +254,8 @@ https://github.com/rileyArndt/ShannonHealthApp/tree/main/Menu
 #### ChatBot -
 The ChatBot folder contains three python files. The "chatresponses.py" processes the user input and composes a reply that matches the user
 request by counting the number of keywords. If there is a request by the user that is only found on the Shannon webpage, there will be two
-cases, the "dataextraction.py" file will extract & format data from the Shannon website then will be used as a reply in the "chatresponses.py"
-file. The second case involves the "chatai.py" file, the UI with the chatbot", if the request the user involves security issues or metadata
+cases, the "dataextraction.py" file will extract & format data from the Shannon website and then will be used as a reply in the "chatresponses.py"
+file. The second case involves the "chatai.py" file, the UI with the chatbot", if the request of the user involves security issues or metadata
 of resources only used on the website, the user will receive a redirection to that page on the website.
 
 https://github.com/rileyArndt/ShannonHealthApp/tree/main/Menu/Chatbot
@@ -269,8 +269,8 @@ a "Search for Medications" screen, which connects to a mockup database to list a
 https://github.com/rileyArndt/ShannonHealthApp/tree/main/Menu/Perscription
 
 #### Login -
-The login contains one .py and one .kv file. Where the KV file handles the UI of the application and the .py file handles the function of the entities on the screen. The .py file has the ability to connect to a database to log information needed for future logins. It also stores audit data on the user in a separate table. It can also send a code to the users email if they forget their password. This is to verify that the person requesting the new password is the owner of the account.
+The login contains one .py and one .kv file. Where the KV file handles the UI of the application and the .py file handles the function of the entities on the screen. The .py file has the ability to connect to a database to log information needed for future logins. It also stores audit data on the user in a separate table. It can also send a code to the user's email if they forget their password. This is to verify that the person requesting the new password is the owner of the account.
 
 ### Map -
-The map contains one .py file. The Map file represents a screen that can be used to allow the user to gain access to an open-source map which will
+The map contains one .py file. The Map file represents a screen that can be used to allow the user to gain access to an open-source map that will
 locate different Shannon facilities as well as the providers that are available at each pharmacy. In the future, a database is planned to keep track of each of the facilities as well as all the providers of each facility using MYSQL, instead of inputting each of the facilities in the python file manually. 
