@@ -269,7 +269,7 @@ a "Search for Medications" screen, which connects to a mockup database to list a
 https://github.com/rileyArndt/ShannonHealthApp/tree/main/Menu/Perscription
 
 #### Login -
-The login contains one .py and one .kv file. Where the KV file handles the UI of the application and the .py file handles the function of the entities on the screen. The .py file has the ability to connect to a database to log information needed for future logins. It also stores audit data on the user in a separate table. It can also send a code to the user's email if they forget their password. This is to verify that the person requesting the new password is the owner of the account.
+The login contains one .py and one .kv file. Where the .kv file handles the UI of the application and the .py file handles the function of the entities on the screen. The .py file has the ability to connect to a database to log information needed for future logins. It also stores audit data on the user in a separate table. It can also send a code to the user's email if they forget their password. This is to verify that the person requesting the new password is the owner of the account.
 
 ### Map -
 The map contains one .py file. The Map file represents a screen that can be used to allow the user to gain access to an open-source map that will
