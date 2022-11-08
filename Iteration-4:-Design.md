@@ -52,25 +52,7 @@
         - Perscription Ready
             The Prescription Costs terminology refers to visual provided
             that gives notice to the client that their medication has been delivered to 
-            a local pharmacy.
-
-         - Search for Medications
-             The Search for Medication feature displays all prescription
-             drugs that are offered to be delivered at a local pharmacy.
-
-         - Create an Account
-            The Search for Medication feature allows the client to insert their email, 
-            have it validated, then give the client access 
-            to other application features.
-
-         - Login 
-            The Login feature allows the client to validate their email and password 
-            and if successful, they gain access to the rest of the application's features.
-
-         - Forgot Account 
-            The Forgot Account feature allows the client to send their email to our database and 
-            checks if their email is valid. If the client's login is successful, they gain
-            access to the page.  
+            a local pharmacy. 
 
     iv. References
 
