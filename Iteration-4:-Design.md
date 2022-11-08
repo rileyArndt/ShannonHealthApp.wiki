@@ -140,9 +140,23 @@ The architecture is divided into five layers.
 
 vii. Boundary conditions
 
-    Startup -
+    Startup Condition -
+
         When the client starts up the application, the application builder will run by running the screen
         manager and the kivy file. The kivy file is the GUI that the client will see once the system
         has booted. The client will only have access to the Login subsystem until they are able to authenticate
         their email and password until their information has become recognized within the database.
         (e.g. Creating an Account, Logging in with correct account information.)
+
+    Shutdown Condition -
+    
+        The client will be able to shutdown the software by closing the application forcefully using their typical
+        Android/IOS behavior or they can click the logout button by clicking the 3 lines in the menu page, press logout,
+        and the system will shutdown properly. This feature is planned to be available within the "Menu" subsystem.
+
+    Error Behavior -
+
+        If the client experiences an error within the system, we want to present an exception to the user or perhaps 
+        referring them to a different subsystem without the system automatically shutting down. The functionality of this 
+        error behavior may allow our application to be user friendly. This feature is planned to be implemented within
+        the "Perscription", "Chatbot", and "Menu" subsystems which directly interact with the client.
