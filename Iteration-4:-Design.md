@@ -127,6 +127,7 @@ iv. Persistent data management
 v. Access control and security
 
 vi. Global software control
+
    Once every component has been completed and tested, each component will be integrated into One Folder.
    Within the folder, there will be a file that will hold the screen manager and the application builder
    which allows a client to be able to access each screen starting with the Login Screen (e.g. If the user
