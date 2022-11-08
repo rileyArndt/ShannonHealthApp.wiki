@@ -18,3 +18,23 @@
         - Provider Search
         - Perscription Costs
         - Perscription Notifications
+
+     iii. Definitions, acronyms, and abbreviations
+ 
+        - Telemedicine Launch
+            
+            The Telemedicine Launch allows the client to speak to
+            an active healthcare provider without any appointment,
+            if their medical needs are minor.
+
+        - Chatbot/Help Feature
+
+            The Chatbot Feature is primarily of use when the client
+            may have trouble navigating the application and if they
+            are unfamiliar with certain Shannon terminology.
+
+        - Provider Search
+        - Pay Bill
+        - Urgent Care Wait Times
+        - Perscription Costs
+        - Perscription Notifications       
