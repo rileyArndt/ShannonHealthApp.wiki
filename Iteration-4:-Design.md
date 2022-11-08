@@ -71,3 +71,9 @@
             The Forgot Account feature allows the client to send their email to our database and 
             checks if their email is valid. If the client's login is successful, they gain
             access to the page.  
+
+    iv. References
+
+            “Shannon.” Shannon Medical Center, www.shannonhealth.com. Accessed 11 Nov. 2022.
+
+            Short, Steven. “Shannon App.” Shannon Medical Center, 30 Aug. 2022, shorturl.at/cglQW.
