@@ -76,3 +76,10 @@
 
             “Shannon.” Shannon Medical Center, www.shannonhealth.com. Accessed 11 Nov. 2022.
             Short, Steven. “Shannon App.” Shannon Medical Center, 30 Aug. 2022, shorturl.at/cglQW.
+
+    v. Overview
+
+            The Shannon Mobile Application should reuse features from previous software
+            developed by Shannon to give clients familiarity with the proposed system but
+            also provide new features to make reused features easier to access for clients
+            who are unfamiliar with the previous Shannon Medical software.
