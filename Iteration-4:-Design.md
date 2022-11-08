@@ -75,5 +75,4 @@
     iv. References
 
             “Shannon.” Shannon Medical Center, www.shannonhealth.com. Accessed 11 Nov. 2022.
-
             Short, Steven. “Shannon App.” Shannon Medical Center, 30 Aug. 2022, shorturl.at/cglQW.
