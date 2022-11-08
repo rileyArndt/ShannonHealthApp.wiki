@@ -160,3 +160,67 @@ vii. Boundary conditions
         referring them to a different subsystem without the system automatically shutting down. The functionality of this 
         error behavior may allow our application to be user friendly. This feature is planned to be implemented within
         the "Perscription", "Chatbot", and "Menu" subsystems which directly interact with the client.
+
+4. Subsystem services
+
+* Glossary
+        Telemedicine Launch:
+            
+            The Telemedicine Launch allows the client to speak to
+            an active healthcare provider without any appointment,
+            if their medical needs are minor.
+
+        Chatbot/Help Feature:
+
+            The Chatbot Feature is primarily of use when the client
+            may have trouble navigating the application and if they
+            are unfamiliar with certain Shannon terminology.
+
+        Provider Search:
+
+            The Provider Search feature gives the client access to all
+            available Shannon Hospital locations and the available
+            providers for the client's needs within each facility.
+ 
+        Urgent Care Wait Times:
+            
+            The client will be able to access the waiting time to receive
+            help for their needs for each local Shannon facility.
+
+        Perscription Costs:
+
+            The Prescription Costs terminology refers to the total
+            amount of money needed to purchase an available prescription drug.
+
+        Perscription Ready:
+            The Prescription Costs terminology refers to visual provided
+            that gives notice to the client that their medication has been delivered to 
+            a local pharmacy.
+
+         Search for Medications:
+             The Search for Medication feature displays all prescription
+             drugs that are offered to be delivered at a local pharmacy.
+
+         Create an Account:
+            The Search for Medication feature allows the client to insert their email, 
+            have it validated, then give the client access 
+            to other application features.
+
+         Login:
+            The Login feature allows the client to validate their email and password 
+            and if successful, they gain access to the rest of the application's features.
+
+         Forgot Account: 
+            The Forgot Account feature allows the client to send their email to our database and 
+            checks if their email is valid. If the client's login is successful, they gain
+            access to the page. 
+
+         Menu:
+            The Menu subsystem allows the user access any of the screens within one page.
+   
+         Provider:
+            The Provider subsystem allows the user to find Shannon healthcare providers
+            using a map service.
+
+         MyChartLinks:
+            The MyChartLinks subsystem allows the user to access their Shannon MyChart links.
