@@ -78,7 +78,7 @@ The architecture is divided into five layers.
 
 ### 3. Proposed software architecture
 
-#### i. Overview
+i. Overview
 
    The system architecture that our system is shifting towards is a "Repository Architecture".
    The Repository Architecture states that "All system data is managed through a central repository"
