@@ -164,6 +164,7 @@ vii. Boundary conditions
 4. Subsystem services
 
 * Glossary
+
         Telemedicine Launch:
             
             The Telemedicine Launch allows the client to speak to
