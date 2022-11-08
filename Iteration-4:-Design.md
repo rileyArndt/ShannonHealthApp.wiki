@@ -63,6 +63,11 @@
             have it validated, then give the client access 
             to other application features.
 
-Login - Allows the user to validate their email and password and if successful, they gain access to the rest of the application's features.
+         - Login 
+            The Login feature allows the client to validate their email and password 
+            and if successful, they gain access to the rest of the application's features.
 
-Forgot Account - Allows the user to send their email to the database and checks if the user's email is valid.  
+         - Forgot Account 
+            The Forgot Account feature allows the client to send their email to our database and 
+            checks if their email is valid. If the client's login is successful, they gain
+            access to the page.  
