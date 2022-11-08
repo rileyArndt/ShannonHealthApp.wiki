@@ -131,13 +131,11 @@ vi. Global software control
     Once every component has been completed and tested, each component 
     will be integrated into one folder.
     
-    Within the folder, there will be a file that will hold the screen manager 
-    and the application builder which allows a client to be able to access each 
-    screen starting with the Login Screen. For example, if the user
-    clicks the Chatbot Page from the Menu Page, the screen manager will 
-    notice the client's request to change from one screen/folder to another and 
-    thus shows how the subsystems synchronize). When the client accesses a different 
-    page, the widgets in each subsystem will be restarted unless their
+    Within the folder, there will be a file that will hold the screen manager and the application builder 
+    which allows a client to be able to access each screen starting with the Login Screen. For example, 
+    if the user clicks the Chatbot Page from the Menu Page, the screen manager will notice the client's 
+    request to change from one screen/folder to another and thus shows how the subsystems synchronize). 
+    When the client accesses a different page, the widgets in each subsystem will be restarted unless their
     held data is being saved to our database manager.
 
 vii. Boundary conditions
