@@ -61,7 +61,7 @@
             also provide new features to make reused features easier to access for clients
             who are unfamiliar with the previous Shannon Medical software.
 
-## 2. Current software architecture
+#### 2. Current software architecture
     
 Our current software architecture designed using the **"layered architecture format"**.
 The architecture is divided into five layers. 
@@ -82,7 +82,7 @@ The architecture is divided into five layers.
     The database layer is responsible for keeping the client's data stored for ease of use of the
     system without typing in the same information.
 
-## 3. Proposed software architecture
+#### 3. Proposed software architecture
 
 #### i. Overview
 
@@ -138,9 +138,9 @@ vii. Boundary conditions
         error behavior may allow our application to be user friendly. This feature is planned to be implemented within
         the "Perscription", "Chatbot", and "Menu" subsystems which directly interact with the client.
 
-## 4. Subsystem services
+#### 4. Subsystem services
 
-* Glossary
+#### * Glossary
 
         Telemedicine Launch:
             
