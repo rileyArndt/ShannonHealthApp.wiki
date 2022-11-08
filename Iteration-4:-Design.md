@@ -134,7 +134,7 @@ vii. Boundary conditions
 
 ### 4. Subsystem services
 
-#### * Glossary
+### * Glossary
 
         Telemedicine Launch:
             
