@@ -34,6 +34,11 @@
             are unfamiliar with certain Shannon terminology.
 
         - Provider Search
+
+            The Provider Search feature gives the client access to all
+            available Shannon Hospital locations and the available
+            providers for the client's needs within each facility.
+ 
         - Pay Bill
         - Urgent Care Wait Times
         - Perscription Costs
