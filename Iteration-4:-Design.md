@@ -19,13 +19,7 @@
         - Perscription Costs
         - Perscription Notifications
 
-     iii. Definitions, acronyms, and abbreviations
- 
-        - Telemedicine Launch
-            
-            The Telemedicine Launch allows the client to speak to
-            an active healthcare provider without any appointment,
-            if their medical needs are minor.
+     iii. Definitions, acronyms, and abbreviations 
 
         - Chatbot/Help Feature
 
