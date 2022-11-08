@@ -99,7 +99,8 @@ The architecture is divided into five layers.
     The business logic layer is responsible for how the features function with the system by
     collecting a client's data based on which feature was used within the services layer.
 #### Persistent Layer
-    The persistent layer maintains responsibility for the communication between the system and the database.
+    The persistent layer maintains responsibility for the communication between the system 
+    and the database.
 #### Database Layer
     The database layer is responsible for keeping the client's data stored for ease of use of the
     system without typing in the same information.
