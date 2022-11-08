@@ -106,3 +106,12 @@ The architecture is divided into five layers.
     system without typing in the same information.
 
 ### 3. Proposed software architecture
+
+    i. Overview
+
+       The system architecture that our system is shifting towards is a "Repository Architecture".
+       The Repository Architecture states that "All system data is managed through a central repository"
+       which is able to be accessed by all of the system components. While most of our system components
+       are able to run independently (e.g. Login, Menu) , once the components of our system have
+       been connected, a fault in one component can affect the system as a whole (e.g. If the Perscription
+       Folder has a fault the Menu will not be able to ran properly.)
