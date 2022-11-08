@@ -45,4 +45,8 @@
             help for their needs for each local Shannon facility.
 
         - Perscription Costs
+
+            The Prescription Costs terminology refers to the total
+            amount of money needed to purchase an available prescription drug.
+
         - Perscription Notifications       
