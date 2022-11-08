@@ -107,7 +107,7 @@ The architecture is divided into five layers.
 
 ### 3. Proposed software architecture
 
-i. Overview
+#### i. Overview
 
    The system architecture that our system is shifting towards is a "Repository Architecture".
    The Repository Architecture states that "All system data is managed through a central repository"
@@ -116,17 +116,17 @@ i. Overview
    been connected, a fault in one component can affect the system as a whole (e.g. If the Perscription
    Folder has a fault the Menu will not be able to run properly.)
 
-ii. Subsystem Decomposition
+#### ii. Subsystem Decomposition
 
 ![](https://i.postimg.cc/mkpvBXJR/system-Page-1-drawio-1.png)
 
-iii. Hardware/software mapping
+#### iii. Hardware/software mapping
 
-iv. Persistent data management
+#### iv. Persistent data management
 
-v. Access control and security
+#### v. Access control and security
 
-vi. Global software control
+#### vi. Global software control
 
     Once every component has been completed and tested, each component 
     will be integrated into one folder.
