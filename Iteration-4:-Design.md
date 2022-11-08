@@ -83,3 +83,16 @@
             developed by Shannon to give clients familiarity with the proposed system but
             also provide new features to make reused features easier to access for clients
             who are unfamiliar with the previous Shannon Medical software.
+
+## 2. Current software architecture
+    
+Our current software architecture designed using the "layered architecture format".
+The architecture is divided into five layers. The presentation layer is responsible 
+to the user interface of our application by providing a graphical interface that the 
+client utilizes to communicate with the system. The services layer handles the available 
+features of the system which is directly accessed by the presentation layer.
+The business logic layer is responsible for how the features function with the system by
+collecting a client's data based on which feature was used within the services layer.
+The persistent layer maintains responsibility for the communication between the system and the database.
+The database layer is responsible for keeping the client's data stored for ease of use of the
+system without typing in the same information.
