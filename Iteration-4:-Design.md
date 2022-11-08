@@ -105,5 +105,5 @@ The architecture is divided into five layers.
     The persistent layer maintains responsibility for the communication between the system and the database.
 
 #### Database Layer
-The database layer is responsible for keeping the client's data stored for ease of use of the
-system without typing in the same information.
+    The database layer is responsible for keeping the client's data stored for ease of use of the
+    system without typing in the same information.
