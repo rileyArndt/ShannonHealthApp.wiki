@@ -38,11 +38,6 @@
             The Provider Search feature gives the client access to all
             available Shannon Hospital locations and the available
             providers for the client's needs within each facility.
- 
-        - Urgent Care Wait Times
-            
-            The client will be able to access the waiting time to receive
-            help for their needs for each local Shannon facility.
 
         - Perscription Costs
 
