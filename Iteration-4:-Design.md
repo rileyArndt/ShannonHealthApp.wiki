@@ -138,7 +138,7 @@ vii. Boundary conditions
         error behavior may allow our application to be user friendly. This feature is planned to be implemented within
         the "Perscription", "Chatbot", and "Menu" subsystems which directly interact with the client.
 
-4. Subsystem services
+### 4. Subsystem services
 
 * Glossary
 
