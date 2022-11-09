@@ -144,6 +144,10 @@ Perscription Subsystem
 
 ![](https://i.postimg.cc/c40RBVLt/chatbot-class-drawio-2.png)
 
+Menu Subsystem
+
+![](https://i.postimg.cc/vZRcvnzq/Untitled-Diagram-drawio-7.png)
+
 ### * Glossary
 
         Telemedicine Launch:
