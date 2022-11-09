@@ -148,6 +148,10 @@ Menu Subsystem
 
 ![](https://i.postimg.cc/5y6H2d5j/68747470733a2f2f692e706f7374696d672e63632f507846377759444b2f6e6578747468696e672d64726177696f2e706e67.png)
 
+Icons Subsystem
+
+![](https://freeimage.host/i/yBhSs4)
+
 ### * Glossary
 
         Telemedicine Launch:
