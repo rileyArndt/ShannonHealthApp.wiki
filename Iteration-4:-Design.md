@@ -150,7 +150,7 @@ Menu Subsystem
 
 Icons Subsystem
 
-![](https://freeimage.host/i/yBhSs4)
+![](https://i.postimg.cc/nL2Ysxm1/fgh-drawio-2.png)
 
 ### * Glossary
 
