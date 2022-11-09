@@ -142,7 +142,7 @@ ChatBot Subsystem
 
 Perscription Subsystem
 
-![](https://i.postimg.cc/Wpf0ZSH0/chatbot-class-drawio-2-drawio-2.png)
+![](https://i.postimg.cc/Gmq1q8nw/chatbot-class-drawio-2-drawio-2-drawio.png)
 
 Menu Subsystem
 
