@@ -136,6 +136,9 @@ vii. Boundary conditions
 
 ### 4. Subsystem services
 
+ChatBot Subsystem
+![](https://i.postimg.cc/HW8gphwK/chatbot-class-drawio.png)
+
 ### * Glossary
 
         Telemedicine Launch:
