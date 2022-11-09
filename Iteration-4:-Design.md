@@ -138,7 +138,7 @@ vii. Boundary conditions
 
 ChatBot Subsystem
 
-![](https://i.postimg.cc/HW8gphwK/chatbot-class-drawio.png)
+![](https://i.postimg.cc/43MfJ7dk/chatbot-class-drawio-3.png)
 
 Perscription Subsystem
 
