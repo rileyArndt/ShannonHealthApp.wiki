@@ -139,6 +139,9 @@ vii. Boundary conditions
 ChatBot Subsystem
 ![](https://i.postimg.cc/HW8gphwK/chatbot-class-drawio.png)
 
+Perscription Subsystem
+![](https://i.postimg.cc/c40RBVLt/chatbot-class-drawio-2.png)
+
 ### * Glossary
 
         Telemedicine Launch:
