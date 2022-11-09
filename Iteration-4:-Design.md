@@ -93,6 +93,8 @@ ii. Subsystem Decomposition
 
 iii. Hardware/software mapping
 
+![](https://i.postimg.cc/J0qK1Ktn/attempttry-drawio.png)
+
 iv. Persistent data management
 
 v. Access control and security
