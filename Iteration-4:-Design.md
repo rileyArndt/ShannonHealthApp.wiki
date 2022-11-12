@@ -97,6 +97,8 @@ iii. Hardware/software mapping
 
 iv. Persistent data management
 
+![](https://i.postimg.cc/VLHW7gtt/ermodel-shannon-drawio-3.png)
+
 v. Access control and security
 
 ![](https://i.postimg.cc/Y2WtZW64/access-drawio-1.png)
