@@ -154,7 +154,7 @@ Icons Subsystem
 
 Telemedicine Subsystem
 
-![image](https://user-images.githubusercontent.com/114168372/201459378-86d00fc0-0cdf-4728-80fe-e8812970e9fa.png)
+![image](https://user-images.githubusercontent.com/114168372/201459477-46a63d74-63d7-41bd-b12e-c1dc4e1237b3.png)
 
 
 ### * Glossary
