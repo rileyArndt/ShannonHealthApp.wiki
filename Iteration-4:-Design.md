@@ -152,6 +152,11 @@ Icons Subsystem
 
 ![](https://i.postimg.cc/nL2Ysxm1/fgh-drawio-2.png)
 
+Telemedicine Subsystem
+
+![image](https://user-images.githubusercontent.com/114168372/201459378-86d00fc0-0cdf-4728-80fe-e8812970e9fa.png)
+
+
 ### * Glossary
 
         Telemedicine Launch:
