@@ -216,3 +216,4 @@ Icons Subsystem
             The MyChartLinks subsystem allows the user to access their Shannon MyChart links.
 
 ### Appendix. Project Plan
+![image](https://user-images.githubusercontent.com/114168372/201458668-5c3e03e0-8fac-44cc-8a4d-34cc3823bd23.png)
