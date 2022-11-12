@@ -97,6 +97,8 @@ iii. Hardware/software mapping
 
 iv. Persistent data management
 
+![](https://i.postimg.cc/Y2WtZW64/access-drawio-1.png)
+
 v. Access control and security
 
 vi. Global software control
