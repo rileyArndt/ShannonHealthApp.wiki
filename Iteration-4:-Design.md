@@ -158,7 +158,12 @@ Icons Subsystem
 
 Telemedicine Subsystem
 
-![image](https://user-images.githubusercontent.com/114168372/201459477-46a63d74-63d7-41bd-b12e-c1dc4e1237b3.png)
+![Untitled Diagram (1)](https://user-images.githubusercontent.com/114005617/202494720-1d7add74-4c33-4124-aba1-38b71b740f76.jpg)
+
+Widgets/Data At A Glance Subsystem
+
+![Widgets_DataAtAGlance](https://user-images.githubusercontent.com/114005617/202494875-25afcde4-702c-41db-873d-ba7b840f7431.jpg)
+
 
 
 ### * Glossary
