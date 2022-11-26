@@ -189,7 +189,7 @@ https://app.diagrams.net/#G13Jlt0m8K9XZpRSMLROuds9TxAOhImMYJ
 
 ### c. Dynamic Model
 ![](https://i.postimg.cc/XvymBrqK/200001318-1835f7df-a7bd-48f6-acdf-0db27ff2150d-drawio.png)
-https://app.diagrams.net/#G15hcNMMFmxmiKrxNbo3eoNkSLVPB2kDRa
+
 
 ### d. Object Model
 ![](https://i.postimg.cc/1zpsFCY3/68747470733a2f2f692e706f7374696d672e63632f7a42583630664b352f7965732d64726177696f2e706e67-drawio.png)
