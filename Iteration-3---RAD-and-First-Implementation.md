@@ -92,7 +92,7 @@ Multi-tiered Healthcare Application with multiple sub-uses
 
      FR 2 - The system should utilize a chatbot.
 
-     FR 3 - The system should utilize a mockup database.
+     FR 3 - The system should utilize an AWS Database Services for our record information.
 
      FR 4 - The user should be redirected to the actual
             Shannon webpage if their request requires
