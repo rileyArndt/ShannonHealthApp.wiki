@@ -189,8 +189,7 @@ https://app.diagrams.net/#G13Jlt0m8K9XZpRSMLROuds9TxAOhImMYJ
 https://app.diagrams.net/#G15hcNMMFmxmiKrxNbo3eoNkSLVPB2kDRa
 
 ### d. Object Model
-![](https://i.postimg.cc/zBX60fK5/yes-drawio.png)
-shorturl.at/bILU6
+![](https://i.postimg.cc/1zpsFCY3/68747470733a2f2f692e706f7374696d672e63632f7a42583630664b352f7965732d64726177696f2e706e67-drawio.png)
 
 ### e. User interface—navigational paths and screen mock-ups
 ![](https://i.postimg.cc/SRH0675v/userflow-drawio-2.png)
