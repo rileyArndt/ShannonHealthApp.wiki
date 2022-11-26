@@ -98,12 +98,15 @@ Multi-tiered Healthcare Application with multiple sub-uses
             Shannon webpage if their request requires
             insecure information.
      
-     FR 5 - The system must allow the user to access bill payments.
+     FR 5 - The system must allow the user to access bill payments regarding purchases
+            from Shannon Medical Center.
     
      FR 6 - The system must allow the user to search
             for providers.
 
-     FR 7 - The system must show urgent care wait times.
+     FR 7 - The system must show the earliest times
+            a client will be allow to receive help from
+            the medical center.
 
      FR 8 - The system must be able to launch telemedicine
             visits.
