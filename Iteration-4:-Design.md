@@ -88,8 +88,7 @@ i. Overview
    Folder has a fault the Menu will not be able to run properly.)
 
 ii. Subsystem Decomposition
-
-![](https://i.postimg.cc/mkpvBXJR/system-Page-1-drawio-1.png)
+![](https://i.postimg.cc/hGTrLTBr/68747470733a2f2f692e706f7374696d672e63632f6d6b707642584a522f73797374656d2d506167652d312d64726177696f.png)
 
 iii. Hardware/software mapping
 
