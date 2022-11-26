@@ -18,8 +18,23 @@
         - Provider Search
         - Perscription Costs
         - Perscription Notifications
+        - Telemedicine Launch
+        - MyChart Links
 
      iii. Definitions, acronyms, and abbreviations 
+ 
+        - Telemedicine Launch
+            A link that sends the client directly to
+            Shannon's Telemedicine service within their
+            website. The service involves a phone number
+            a client can call to get quick treatment
+            on minor injuries.
+
+        - MyChart Links
+            A medical service used to access appointment information,
+            prescription refills, bill payments, and communication with
+            the doctor's office
+
 
         - Chatbot/Help Feature
 
