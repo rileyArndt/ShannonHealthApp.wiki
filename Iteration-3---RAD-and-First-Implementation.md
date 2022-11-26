@@ -109,7 +109,7 @@ Multi-tiered Healthcare Application with multiple sub-uses
             the medical center.
 
      FR 8 - The system must be able to launch telemedicine
-            visits.
+            visits. (Provides minor medical services over a phone call).
 
 **iii. Non functional Requirements**
 
