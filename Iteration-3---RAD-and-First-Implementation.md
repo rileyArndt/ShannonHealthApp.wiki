@@ -55,8 +55,6 @@ checks if the user's email is valid.
 
 “Kivy on Android¶.” _Kivy_, https://kivy.org/doc/stable/guide/packaging-android.html
 
-“IOS Prequisites¶.” _Kivy_, https://kivy.org/doc/stable/guide/packaging-ios-prerequisites.html
-
 **vi. Overview**
 
 The application will enable the user to navigate
