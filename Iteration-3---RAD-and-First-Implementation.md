@@ -143,7 +143,7 @@ Multi-tiered Healthcare Application with multiple sub-uses
 
         Startup Time: 40.000 ms
         Event Response Time: 20.000 ms
-        Size Limit: 90 MB      
+        Size Limit: 100 MB      
 
      d. Supportability 
 
@@ -155,14 +155,13 @@ Multi-tiered Healthcare Application with multiple sub-uses
 
      e. Implementation
         - Must run on all Android devices with a minimum version of Android 2.2.
-        - Must run on IOS devices supporting iOS 16
         - Must run on Windows platforms supporting versions 10 and above.
 
      f. Interface 
 
         The interface of this Application will be created using the Python Plug-in Kivy.
         Kivy is an open-source development framework that allows programmers to implement
-        a graphical interface for Android, IOS, and desktop applications.
+        a graphical interface for Android applications.
 
      g. Packaging 
 
@@ -170,7 +169,7 @@ Multi-tiered Healthcare Application with multiple sub-uses
         mobile phone application, the goal of this application is to be available in IOS and Android. 
         In order to test and export the deliverables of this application, our application must be packaged
         using Google Collaborate, similar to Jupyter, will allow us to test our application and create
-        a .apk(Android) or .ipa file(IOS) for the user to install on their device.
+        an .apk(Android) file for the user to install on their device.
 
      h. Legal 
 
