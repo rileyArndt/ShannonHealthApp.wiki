@@ -185,11 +185,11 @@ Multi-tiered Healthcare Application with multiple sub-uses
 https://app.diagrams.net/#G13Jlt0m8K9XZpRSMLROuds9TxAOhImMYJ
 
 ### c. Dynamic Model
-![](https://i.postimg.cc/XvymBrqK/200001318-1835f7df-a7bd-48f6-acdf-0db27ff2150d-drawio.png)
+![](https://i.postimg.cc/0NKVJVVG/n-1.png)
 
 
 ### d. Object Model
-![](https://i.postimg.cc/1zpsFCY3/68747470733a2f2f692e706f7374696d672e63632f7a42583630664b352f7965732d64726177696f2e706e67-drawio.png)
+![](https://i.postimg.cc/jqc4CVs0/mm.png)
 
 ### e. User interface—navigational paths and screen mock-ups
 ![](https://i.postimg.cc/SRH0675v/userflow-drawio-2.png)
