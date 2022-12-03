@@ -115,7 +115,7 @@ iv. Persistent data management
 
 v. Access control and security
 
-![](https://i.postimg.cc/Y2WtZW64/access-drawio-1.png)
+![](https://i.postimg.cc/RF20PZmJ/68747470733a2f2f692e706f7374696d672e63632f593257745a5736342f6163636573732d64726177696f2d312e706e67.png)
 
 vi. Global software control
 
