@@ -95,18 +95,15 @@ Multi-tiered Healthcare Application with multiple sub-uses
      FR 4 - The user should be redirected to the actual
             Shannon webpage if their request requires
             insecure information.
-     
-     FR 5 - The system must allow the user to access bill payments regarding purchases
-            from Shannon Medical Center.
     
-     FR 6 - The system must allow the user to search
-            for providers.
+     FR 5 - The system must allow the user to search
+            for pharmacies.
 
-     FR 7 - The system must show the earliest times
+     FR 6 - The system must show the earliest times
             a client will be allow to receive help from
             the medical center.
 
-     FR 8 - The system must be able to launch telemedicine
+     FR 7 - The system must be able to launch telemedicine
             visits. (Provides minor medical services over a phone call).
 
 **iii. Non functional Requirements**
