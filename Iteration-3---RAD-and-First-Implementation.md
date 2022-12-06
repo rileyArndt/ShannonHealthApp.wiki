@@ -90,7 +90,7 @@ Multi-tiered Healthcare Application with multiple sub-uses
 
      FR 2 - The system should utilize a chatbot.
 
-     FR 3 - The system should utilize an AWS Database Services for our record information.
+     FR 3 - The system should utilize a AWS Database Service for our record information.
 
      FR 4 - The user should be redirected to the actual
             Shannon webpage if their request requires
@@ -100,7 +100,7 @@ Multi-tiered Healthcare Application with multiple sub-uses
             for pharmacies.
 
      FR 6 - The system must show the earliest times
-            a client will be allow to receive help from
+            a client will be allowed to receive help from
             the medical center.
 
      FR 7 - The system must be able to launch telemedicine
