@@ -187,7 +187,7 @@ https://app.diagrams.net/#G13Jlt0m8K9XZpRSMLROuds9TxAOhImMYJ
 ![](https://i.postimg.cc/jqc4CVs0/mm.png)
 
 ### e. User interface—navigational paths and screen mock-ups
-![](https://i.postimg.cc/NFf5McB4/usr-drawio.png)
+![](https://i.postimg.cc/wMGbvLSj/usr-drawio-3.png)
 
 # 4. Glossary
 
