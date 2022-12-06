@@ -136,8 +136,6 @@ Multi-tiered Healthcare Application with multiple sub-uses
 
      c. Performance
 
-        Startup Time: 40.000 ms
-        Event Response Time: 20.000 ms
         Size Limit: 100 MB      
 
      d. Supportability 
