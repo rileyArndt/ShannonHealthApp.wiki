@@ -236,7 +236,7 @@ Widgets/Data At A Glance Subsystem
             The Menu subsystem allows the user access any of the screens within one page.
    
          Map/Provider:
-            The Provider subsystem allows the user to find Shannon healthcare providers
+            The Provider subsystem allows the user to find Shannon healthcare facilities
             using a map service.
 
          MyChartLinks:
