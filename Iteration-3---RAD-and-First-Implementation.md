@@ -267,3 +267,8 @@ The login contains one .py and one .kv file. Where the .kv file handles the UI o
 ### Map -
 The map contains one .py file. The Map file represents a screen that can be used to allow the user to gain access to an open-source map that will
 locate different Shannon facilities as well as the providers that are available at each pharmacy. In the future, a database is planned to keep track of each of the facilities as well as all the providers of each facility using MYSQL, instead of inputting each of the facilities in the python file manually. 
+
+## Physical Therapy -
+The physical therapy contains one .py file.
+The use of the specific file is used to show the injury type that the client has.
+The widgets used within the application are GridLayout, Button, and Label.
