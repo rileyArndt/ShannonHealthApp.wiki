@@ -7,7 +7,8 @@ The Purpose of the Shannon Health app is to provide the user with an accessible 
 that allows them to manage their Health and time with Shannon Medical. 
 
 **ii. Scope**
-The Scope of this project is to have and maintain an easy one-to-one connection with the patient and their Care Provider
+The Scope of this project is to have and maintain an easy one-to-one connection with the client
+and the Shannon Medical Center
 - User Health tracking
 - Easy interface with user provider
 - Map to Shannon Locations 
