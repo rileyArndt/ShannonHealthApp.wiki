@@ -83,7 +83,7 @@ Multi-tiered Healthcare Application with multiple sub-uses
 - Prescriptions Overview and Accessibility 
 - Locations Page
 - Doctor Interface ie. Provider Search, Telemedicine access.
-- Basic health improvement pages/trackers Such as Physical Therapy Guide, Dietary Tracker, and Health History.
+- Basic health improvement page such as a Physical Therapy Guide.
 
 **ii. Functional Requirements**
 
