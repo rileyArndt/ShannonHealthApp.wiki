@@ -142,9 +142,7 @@ Multi-tiered Healthcare Application with multiple sub-uses
 
         The goal of this application is to be easily understandable and easily maintained. 
         The app should be easy to change and dynamic in nature. The application will be able
-        to be supported on Android with an SDK 24 or higher / API 26 or higher / NDK 17c. For
-        IOS environments, the hardware will need to support macOS 11.6 or higher and Xcode
-        12.2.1 or above.
+        to be supported on Android with an SDK 24 or higher / API 26 or higher / NDK 17c. 
 
      e. Implementation
         - Must run on all Android devices with a minimum version of Android 2.2.
@@ -162,7 +160,8 @@ Multi-tiered Healthcare Application with multiple sub-uses
         mobile phone application, the goal of this application is to be available in IOS and Android. 
         In order to test and export the deliverables of this application, our application must be packaged
         using Google Collaborate, similar to Jupyter, will allow us to test our application and create
-        an .apk(Android) file for the user to install on their device.
+        an .apk(Android) file for the user to install on their device. If Google Collaborate fails, the use
+        of the platform "Buildozer" will be implemented to create the .apk file for the system.
 
      h. Legal 
 
