@@ -11,7 +11,7 @@ The Scope of this project is to have and maintain an easy one-to-one connection 
 - User Health tracking
 - Easy interface with user provider
 - Map to Shannon Locations 
-- Communication between patient and Doctor
+
 
 **iii. Objectives**
 - Create a User Interface
