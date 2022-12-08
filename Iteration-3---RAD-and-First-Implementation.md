@@ -261,14 +261,11 @@ a "Search for Medications" screen, which connects to a mockup database to list a
 
 https://github.com/rileyArndt/ShannonHealthApp/tree/main/Menu/Perscription
 
-#### Login -
-The login contains one .py and one .kv file. Where the .kv file handles the UI of the application and the .py file handles the function of the entities on the screen. The .py file has the ability to connect to a database to log information needed for future logins. It also stores audit data on the user in a separate table. It can also send a code to the user's email if they forget their password. This is to verify that the person requesting the new password is the owner of the account.
-
-### Map -
+#### Map -
 The map contains one .py file. The Map file represents a screen that can be used to allow the user to gain access to an open-source map that will
 locate different Shannon facilities as well as the providers that are available at each pharmacy. In the future, a database is planned to keep track of each of the facilities as well as all the providers of each facility using MYSQL, instead of inputting each of the facilities in the python file manually. 
 
-### Physical Therapy -
+#### Physical Therapy -
 The physical therapy contains one .py file.
 The use of the specific file is used to show the injury type that the client has.
 The widgets used within the application are GridLayout, Button, and Label.
